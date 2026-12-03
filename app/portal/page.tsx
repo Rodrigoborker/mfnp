@@ -14,7 +14,7 @@ import { whatsappUrl } from "@/lib/whatsapp";
 export const metadata: Metadata = {
   title: { absolute: "Reserve seu flat em Porto de Galinhas, Tamandaré e Carneiros | Meu Flat na Praia" },
   description:
-    "Flats equipados e decorados à beira-mar em Porto de Galinhas, Tamandaré e Praia dos Carneiros. Veja fotos, preço final e disponibilidade e reserve direto.",
+    "Flats equipados e decorados em Porto de Galinhas, Tamandaré e Praia dos Carneiros. Veja fotos, preço final e disponibilidade e reserve direto.",
   alternates: { canonical: PORTAL_URL },
   openGraph: { url: PORTAL_URL, images: [`${PORTAL_URL}/photos/hero-por-do-sol.webp`] },
 };
@@ -79,7 +79,7 @@ export default function PortalHome() {
                 Reserva direta
               </p>
               <h1 className="mb-5 max-w-xl font-heading text-[42px] leading-[1.02] sm:text-[64px]">
-                Seu flat à beira-mar no litoral de Pernambuco
+                Seu flat no litoral de Pernambuco
               </h1>
               <p className="max-w-md text-[17px] text-ink sm:text-[19px]">
                 {FLATS.length} flats equipados e decorados em Porto de Galinhas, Tamandaré e Carneiros.
