@@ -11,6 +11,7 @@ export type Flat = (typeof data.flats)[number];
 // Flat (id do roomType na Ayrton) -> condomínio em lib/condominios.ts.
 // Mantido aqui, e não no JSON, para não se perder a cada importação.
 const CONDO_BY_FLAT: Record<number, string> = {
+  1: "porto-kai-residence",
   2: "porto-kai-residence",
   3: "paulo-brito-residence",
   4: "mare-alta-tamandare",
@@ -19,6 +20,8 @@ const CONDO_BY_FLAT: Record<number, string> = {
   7: "harbor-living",
   8: "terraza-tamandare",
   9: "beach-porto",
+  10: "prime-beach-carneiros",
+  11: "nixxus-ii",
   12: "bela-vista",
 };
 
