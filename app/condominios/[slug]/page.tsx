@@ -16,7 +16,7 @@ import FaqAccordion from "@/components/FaqAccordion";
 import ImageSlot from "@/components/ImageSlot";
 import Reveal from "@/components/Reveal";
 import RevealImage from "@/components/RevealImage";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, reserveHref } from "@/lib/site";
 import { whatsappUrl } from "@/lib/whatsapp";
 import {
   CONDOMINIOS,
@@ -338,7 +338,7 @@ export default async function CondominioPage({
               Fazemos uma avaliação do imóvel antes de qualquer proposta.
               Quer apenas se hospedar? Veja as opções no{" "}
               <a
-                href="/flats"
+                href={reserveHref()}
                 className="text-white underline"
               >
                 site de reservas

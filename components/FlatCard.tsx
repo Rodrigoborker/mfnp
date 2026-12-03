@@ -7,10 +7,12 @@ export default function FlatCard({
   flat,
   query = "",
   priority = false,
+  baseHref = "",
 }: {
   flat: Flat;
   query?: string;
   priority?: boolean;
+  baseHref?: string;
 }) {
   const cover = flat.photos[0];
   const condo = condoOf(flat);
@@ -18,7 +20,7 @@ export default function FlatCard({
 
   return (
     <Link
-      href={`/flats/${flat.slug}${query ? `?${query}` : ""}`}
+      href={`${baseHref}/flats/${flat.slug}${query ? `?${query}` : ""}`}
       className="group block overflow-hidden rounded-[10px] bg-card shadow-[0_3px_10px_rgba(0,0,0,0.08)] transition-shadow hover:shadow-[0_8px_24px_rgba(0,0,0,0.12)]"
     >
       <div className="relative aspect-[4/3] overflow-hidden">

@@ -2,17 +2,18 @@ import Link from "next/link";
 import Image from "next/image";
 import { KeyRound, Menu, Search } from "lucide-react";
 import NavLinks from "./NavLinks";
+import { reserveHref } from "@/lib/site";
 
 const NAV_LINKS = [
   { href: "/", label: "Início" },
-  { href: "/flats", label: "Flats" },
+  { href: reserveHref(), label: "Flats" },
   { href: "/porto-de-galinhas", label: "Destinos" },
   { href: "/gestao-de-imoveis", label: "Sobre" },
   { href: "/para-proprietarios", label: "Para proprietários" },
   { href: "https://wa.me/5581994869792", label: "Contato" },
 ];
 
-const RESERVAS_URL = "/flats";
+const RESERVAS_URL = reserveHref();
 const OWNER_PORTAL_URL =
   "https://reservas.meuflatnapraia.com.br/pt-br/owner-portal/login";
 

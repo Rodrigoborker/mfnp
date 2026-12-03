@@ -19,7 +19,13 @@ const addDays = (iso: string, n: number) => {
 
 type Defaults = { destino?: string; checkin?: string; checkout?: string; adults?: string };
 
-export default function BookingSearch({ defaults = {} }: { defaults?: Defaults }) {
+export default function BookingSearch({
+  defaults = {},
+  action = "/flats",
+}: {
+  defaults?: Defaults;
+  action?: string;
+}) {
   const [guests, setGuests] = useState(Number(defaults.adults) || 2);
   const [checkin, setCheckin] = useState(defaults.checkin ?? "");
   const [checkout, setCheckout] = useState(defaults.checkout ?? "");
@@ -27,7 +33,7 @@ export default function BookingSearch({ defaults = {} }: { defaults?: Defaults }
 
   return (
     <form
-      action="/flats"
+      action={action}
       method="get"
       className="grid gap-2 rounded-[28px] bg-white p-3 shadow-[0_4px_14px_rgba(0,0,0,0.12)] lg:grid-cols-[1.2fr_1fr_1fr_1fr_auto] lg:items-center lg:p-2.5 lg:pl-3"
     >

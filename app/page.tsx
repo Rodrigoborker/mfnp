@@ -7,6 +7,7 @@ import Reveal from "@/components/Reveal";
 import BookingSearch from "@/components/BookingSearch";
 import FlatCard from "@/components/FlatCard";
 import { FLATS } from "@/lib/flats";
+import { reserveHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
@@ -158,7 +159,7 @@ export default function HomePage() {
           </div>
 
           <div className="relative z-10 -mt-10 px-2 sm:-mt-12 sm:px-8">
-            <BookingSearch />
+            <BookingSearch action={reserveHref("/flats")} />
           </div>
         </section>
 
@@ -166,14 +167,14 @@ export default function HomePage() {
         <section className="mx-auto max-w-brand px-6 py-16">
           <Reveal className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <H2 className="!text-[32px] sm:!text-[40px]">Nossos flats em destaque</H2>
-            <Link href="/flats" className={LINK_CLS}>
+            <Link href={reserveHref()} className={LINK_CLS}>
               Ver todos os flats →
             </Link>
           </Reveal>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
             {FEATURED.map((flat, i) => (
               <Reveal key={flat.id} delay={i * 0.06}>
-                <FlatCard flat={flat} />
+                <FlatCard flat={flat} baseHref={reserveHref("")} />
               </Reveal>
             ))}
           </div>

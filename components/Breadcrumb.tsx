@@ -5,13 +5,17 @@ export default function Breadcrumb({
   current,
   href,
   parent,
+  baseUrl = SITE_URL,
+  homeLabel = "Home",
 }: {
   current: string;
   href: string;
   parent?: { name: string; href: string };
+  baseUrl?: string;
+  homeLabel?: string;
 }) {
   const trail = [
-    { name: "Home", href: "/" },
+    { name: homeLabel, href: "/" },
     ...(parent ? [parent] : []),
     { name: current, href },
   ];
@@ -23,7 +27,7 @@ export default function Breadcrumb({
       "@type": "ListItem",
       position: i + 1,
       name: item.name,
-      item: i === 0 ? SITE_URL : `${SITE_URL}${item.href}`,
+      item: i === 0 ? baseUrl : `${baseUrl}${item.href}`,
     })),
   };
 
@@ -38,7 +42,7 @@ export default function Breadcrumb({
         className="mx-auto max-w-brand px-6 pt-5 text-[20px] text-ink-soft"
       >
         <Link href="/" className="text-ink-soft hover:text-navy">
-          Home
+          {homeLabel}
         </Link>{" "}
         <span className="mx-1.5">›</span>{" "}
         {parent && (
