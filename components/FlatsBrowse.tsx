@@ -67,11 +67,6 @@ export default function FlatsBrowse({ sp }: { sp: FlatsSearch }) {
             })}
           </nav>
 
-          <p className="mb-5 text-[14px] text-ink-soft">
-            {flats.length} {flats.length === 1 ? "flat encontrado" : "flats encontrados"}
-            {adults ? ` para ${adults} ${adults === 1 ? "hóspede" : "hóspedes"}` : ""}
-          </p>
-
           {flats.length ? (
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {flats.map((f, i) => (

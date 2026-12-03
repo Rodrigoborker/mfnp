@@ -7,7 +7,7 @@ import BookingSearch from "@/components/BookingSearch";
 import FlatCard from "@/components/FlatCard";
 import ImageSlot from "@/components/ImageSlot";
 import Reveal from "@/components/Reveal";
-import { DESTINOS_FLATS, FLATS, matchesDestino } from "@/lib/flats";
+import { DESTINOS_FLATS, FLATS } from "@/lib/flats";
 import { PORTAL_URL } from "@/lib/site";
 import { whatsappUrl } from "@/lib/whatsapp";
 
@@ -82,7 +82,7 @@ export default function PortalHome() {
                 Seu flat no litoral de Pernambuco
               </h1>
               <p className="max-w-md text-[17px] text-ink sm:text-[19px]">
-                {FLATS.length} flats equipados e decorados em Porto de Galinhas, Tamandaré e Carneiros.
+                Flats equipados e decorados em Porto de Galinhas, Tamandaré e Carneiros.
               </p>
             </div>
           </div>
@@ -98,7 +98,6 @@ export default function PortalHome() {
           </Reveal>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
             {DESTINOS_FLATS.map((d, i) => {
-              const count = FLATS.filter((f) => matchesDestino(f, d.slug)).length;
               return (
                 <Reveal key={d.slug} delay={i * 0.06}>
                   <Link
@@ -110,7 +109,7 @@ export default function PortalHome() {
                     <div className="absolute inset-x-0 bottom-0 p-5 text-white">
                       <div className="font-heading text-[26px] leading-tight">{d.nome}</div>
                       <div className="text-[14px] text-white/80">
-                        {count} {count === 1 ? "flat" : "flats"} →
+                        Ver flats →
                       </div>
                     </div>
                   </Link>
@@ -130,7 +129,7 @@ export default function PortalHome() {
               href="/flats"
               className="border-b border-navy pb-0.5 text-[13px] font-semibold uppercase tracking-[0.12em] text-navy hover:border-orange hover:text-orange"
             >
-              Ver os {FLATS.length} flats →
+              Ver todos os flats →
             </Link>
           </Reveal>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
