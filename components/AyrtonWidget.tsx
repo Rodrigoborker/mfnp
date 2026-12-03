@@ -1,8 +1,8 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { ExternalLink, MessageCircle } from "lucide-react";
-import { engineFlatUrl, engineIframeUrl, type Stay } from "@/lib/booking";
+import { brl, engineFlatUrl, engineIframeUrl, type Quote, type Stay } from "@/lib/booking";
 import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
 
 const noop = () => () => {};
@@ -13,13 +13,17 @@ const brDate = (iso?: string) =>
 // O botão "Reservar" da Ayrton abre whatsapp:// (só funciona com o app
 // instalado; no computador vira aba em branco). Este botão faz o mesmo pedido
 // por um link que sempre abre: WhatsApp Web no computador, app no celular.
-function bookingMessage(title: string, stay: Stay | null) {
+function bookingMessage(title: string, stay: Stay | null, quote: Quote | null) {
   const ci = brDate(stay?.checkin);
   const co = brDate(stay?.checkout);
   const lines = [`Olá! Quero reservar o flat "${title}".`];
   if (ci && co) lines.push(`Check-in: ${ci} → Check-out: ${co}`);
   else lines.push("Ainda vou definir as datas.");
   if (stay?.adults) lines.push(`Hóspedes: ${stay.adults}`);
+  if (quote)
+    lines.push(
+      `Total: ${brl(quote.total)} (${quote.nights} ${quote.nights === 1 ? "noite" : "noites"}, taxas incluídas)`,
+    );
   // stay só existe depois da hidratação, então window já está disponível.
   if (stay) lines.push(window.location.origin + window.location.pathname);
   return lines.join("\n");
@@ -56,7 +60,28 @@ export default function AyrtonWidget({ flatId, title }: { flatId: number; title:
           };
         })();
 
-  const message = bookingMessage(title, stay);
+  // Total das datas (API da Ayrton via /api/quote, em cache) para ir na mensagem.
+  const quoteKey =
+    stay?.checkin && stay?.checkout
+      ? `flat=${flatId}&checkin=${stay.checkin}&checkout=${stay.checkout}&adults=${stay.adults ?? 2}`
+      : null;
+  const [fetched, setFetched] = useState<{ key: string; quote: Quote | null } | null>(null);
+  useEffect(() => {
+    if (!quoteKey) return;
+    let alive = true;
+    fetch(`/api/quote?${quoteKey}`)
+      .then((r) => (r.status === 200 ? r.json() : null))
+      .then((d) => {
+        if (alive) setFetched({ key: quoteKey, quote: d?.available ? { total: d.total, nights: d.nights } : null });
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [quoteKey]);
+  const quote = fetched && fetched.key === quoteKey ? fetched.quote : null;
+
+  const message = bookingMessage(title, stay, quote);
 
   return (
     <div className="overflow-hidden rounded-[10px] border border-border bg-white shadow-[0_4px_14px_rgba(0,0,0,0.08)]">

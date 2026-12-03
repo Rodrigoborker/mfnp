@@ -35,3 +35,10 @@ export function engineFlatUrl(flatId: number, stay: Stay = {}) {
   q.set("utm_medium", "link");
   return `${ENGINE_URL}/pt-br/roomType/${flatId}?${q}`;
 }
+
+// Cotação vinda da API da Ayrton (lib/ayrton.ts, só servidor).
+export type Quote = { total: number; nights: number };
+export type QuoteMap = Record<number, Quote>;
+
+export const brl = (v: number) =>
+  v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 2 });

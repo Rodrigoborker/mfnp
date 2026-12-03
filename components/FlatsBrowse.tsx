@@ -3,6 +3,7 @@ import BookingSearch from "@/components/BookingSearch";
 import FlatCard from "@/components/FlatCard";
 import Reveal from "@/components/Reveal";
 import { DESTINOS_FLATS, FLATS, matchesDestino, stayQuery } from "@/lib/flats";
+import { quoteStay } from "@/lib/ayrton";
 
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
 
@@ -10,15 +11,23 @@ export type FlatsSearch = Record<string, string | string[] | undefined>;
 
 // Conteúdo da busca de flats (sem header/rodapé), usado no site principal
 // (/flats) e no portal de reservas.
-export default function FlatsBrowse({ sp }: { sp: FlatsSearch }) {
+export default async function FlatsBrowse({ sp }: { sp: FlatsSearch }) {
   const destino = one(sp.destino);
   const stay = { checkin: one(sp.checkin), checkout: one(sp.checkout), adults: one(sp.adults) };
   const adults = Number(stay.adults) || 0;
   const query = stayQuery(stay).toString();
 
-  const flats = FLATS.filter((f) => matchesDestino(f, destino)).filter(
+  // Com datas válidas, a API da Ayrton diz quem está livre e quanto custa.
+  // null = sem cotação (sem datas ou API fora): lista como antes, sem preços.
+  const quotes = await quoteStay(stay.checkin, stay.checkout, stay.adults);
+
+  const matching = FLATS.filter((f) => matchesDestino(f, destino)).filter(
     (f) => !adults || (f.capacity ?? 0) >= adults,
   );
+  // Livres primeiro (na ordem de sempre), indisponíveis no fim.
+  const flats = quotes
+    ? [...matching.filter((f) => quotes[f.id]), ...matching.filter((f) => !quotes[f.id])]
+    : matching;
 
   const tabHref = (slug?: string) => {
     const q = stayQuery(stay);
@@ -71,7 +80,12 @@ export default function FlatsBrowse({ sp }: { sp: FlatsSearch }) {
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {flats.map((f, i) => (
                 <Reveal key={f.id} delay={(i % 3) * 0.06}>
-                  <FlatCard flat={f} query={query} priority={i < 3} />
+                  <FlatCard
+                    flat={f}
+                    query={query}
+                    priority={i < 3}
+                    quote={quotes ? (quotes[f.id] ?? null) : undefined}
+                  />
                 </Reveal>
               ))}
             </div>
