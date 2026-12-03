@@ -34,7 +34,16 @@ const TEXT_OVERRIDES: Record<number, Partial<Pick<Flat, "summary" | "space" | "n
   },
 };
 
-export const FLATS: Flat[] = data.flats.map((f) => ({ ...f, ...TEXT_OVERRIDES[f.id] }));
+// Números errados no cadastro da Ayrton. Quando corrigirem lá, pode apagar.
+const FACT_OVERRIDES: Record<number, Partial<Pick<Flat, "bathrooms">>> = {
+  6: { bathrooms: 1 }, // Ora Beach: vem com 4 banheiros, o studio tem 1
+};
+
+export const FLATS: Flat[] = data.flats.map((f) => ({
+  ...f,
+  ...TEXT_OVERRIDES[f.id],
+  ...FACT_OVERRIDES[f.id],
+}));
 
 export function getFlat(slug: string) {
   return FLATS.find((f) => f.slug === slug) ?? null;

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BadgeCheck, CalendarCheck, CreditCard, MessageCircle, Receipt, Star } from "lucide-react";
+import { BadgeCheck, CalendarCheck, MessageCircle, Receipt, Star } from "lucide-react";
 import PortalHeader from "@/components/portal/PortalHeader";
 import PortalFooter from "@/components/portal/PortalFooter";
 import BookingSearch from "@/components/BookingSearch";
@@ -27,26 +27,26 @@ const DEST_PHOTO: Record<string, string> = {
 
 const WHY = [
   {
-    icon: Receipt,
-    title: "Preço final na tela",
-    desc: "Diárias e taxa de limpeza somadas antes de você reservar, com taxas e impostos incluídos.",
+    icon: Star,
+    title: "Nota 9,5 no Booking.com",
+    desc: "E 4,8 de 5 no Airbnb. São as notas que os hóspedes dão aos flats que a gente cuida.",
   },
   {
-    icon: Star,
-    title: "Hóspedes aprovam",
-    desc: "Notas 9,5 de 10 no Booking.com e 4,8 de 5 no Airbnb nos flats que administramos.",
+    icon: Receipt,
+    title: "O total que você vê é o que você paga",
+    desc: "Diárias, limpeza, taxas e impostos já vêm somados antes de você reservar.",
   },
   {
     icon: MessageCircle,
-    title: "Equipe local",
-    desc: "Atendimento direto pelo WhatsApp, antes e durante a estadia.",
+    title: "Gente de verdade no litoral",
+    desc: "Você fala direto com a equipe que prepara o flat, pelo WhatsApp, da reserva ao check-out.",
   },
 ];
 
 const STEPS = [
   { icon: CalendarCheck, title: "Escolha datas e flat", desc: "Filtre por destino e número de hóspedes." },
   { icon: BadgeCheck, title: "Confira o preço final", desc: "O calendário mostra disponibilidade e o total da estadia." },
-  { icon: CreditCard, title: "Reserve com segurança", desc: "O pagamento é feito no nosso sistema de reservas." },
+  { icon: MessageCircle, title: "Reserve pelo WhatsApp", desc: "Toque em Reservar pelo WhatsApp e a nossa equipe confirma tudo com você." },
 ];
 
 const Eyebrow = ({ children }: { children: React.ReactNode }) => (
@@ -144,8 +144,7 @@ export default function PortalHome() {
         <section className="bg-sand">
           <div className="mx-auto max-w-brand px-6 py-16">
             <Reveal className="mb-10 max-w-2xl">
-              <Eyebrow>Por que reservar aqui</Eyebrow>
-              <H2>Reserva direta com quem cuida do flat</H2>
+              <H2>Por que reservar aqui</H2>
             </Reveal>
             <div className="grid gap-6 sm:grid-cols-3">
               {WHY.map((w, i) => (
