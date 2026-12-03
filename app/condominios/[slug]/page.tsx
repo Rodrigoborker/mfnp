@@ -338,7 +338,7 @@ export default async function CondominioPage({
               Fazemos uma avaliação do imóvel antes de qualquer proposta.
               Quer apenas se hospedar? Veja as opções no{" "}
               <a
-                href="https://reservas.meuflatnapraia.com.br"
+                href="/flats"
                 className="text-white underline"
               >
                 site de reservas

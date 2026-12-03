@@ -1,25 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import {
-  Hammer,
-  CalendarCheck,
-  TrendingUp,
-  Megaphone,
-  Headphones,
-  BarChart3,
-  Banknote,
-  ClipboardCheck,
-  KeyRound,
-  Cpu,
-  Users,
-  ShieldCheck,
-} from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ImageSlot from "@/components/ImageSlot";
 import Reveal from "@/components/Reveal";
-import HeroVideo from "@/components/HeroVideo";
-import ParallaxHero from "@/components/ParallaxHero";
+import BookingSearch from "@/components/BookingSearch";
+import FlatCard from "@/components/FlatCard";
+import { FLATS } from "@/lib/flats";
 
 export const metadata: Metadata = {
   title: {
@@ -32,42 +19,24 @@ export const metadata: Metadata = {
 
 const FULL_SERVICE = [
   {
-    icon: Banknote,
-    title: "Repasses diretos e rastreáveis",
-    desc: "O valor de cada reserva cai direto na conta cadastrada pelo proprietário. Entrada, taxa de cada canal e saldo líquido aparecem na área exclusiva assim que a reserva é confirmada.",
+    title: "Repasse direto",
+    desc: "Cada reserva cai na sua conta, com extrato na área do proprietário.",
+    photo: "/photos/transparencia-financeira.jpg",
   },
   {
-    icon: TrendingUp,
-    title: "Precificação dinâmica por dados",
-    desc: "Tarifas ajustadas diariamente conforme demanda, sazonalidade, eventos e concorrência direta em Porto de Galinhas, Tamandaré e Carneiros, para reduzir vacância na baixa temporada sem sacrificar a diária média na alta.",
+    title: "Preço por dados",
+    desc: "Tarifa ajustada todo dia por demanda, sazonalidade e concorrência.",
+    photo: "/photos/precificacao-dados.jpg",
   },
   {
-    icon: ClipboardCheck,
-    title: "Vistorias em toda estadia",
-    desc: "Checklist fotográfico de entrada e saída em cada hospedagem, com registro de avarias e conferência de enxoval. Dano identificado é registrado e cobrado do responsável pela reserva; o proprietário não entra com essa conta.",
+    title: "Vistoria em toda estadia",
+    desc: "Checklist com fotos na entrada e na saída de cada hóspede.",
+    photo: "/photos/preparacao-mare-alta.jpg",
   },
   {
-    icon: KeyRound,
     title: "Uso próprio sem burocracia",
-    desc: "O proprietário avisa com antecedência pela área exclusiva e o período fica reservado no calendário, sem multa nem negociação caso a caso.",
-  },
-];
-
-const DIFFERENTIATORS = [
-  {
-    icon: Cpu,
-    title: "Tecnologia de precificação e distribuição",
-    desc: "Motor de precificação dinâmica integrado a Airbnb, Booking, Decolar e Google Vacation Rentals, com calendário unificado e bloqueios automáticos entre canais.",
-  },
-  {
-    icon: Users,
-    title: "Equipe local de limpeza e suporte",
-    desc: "Equipe própria de limpeza, manutenção e atendimento presencial em Porto de Galinhas, Tamandaré e Carneiros. Quem resolve um imprevisto do hóspede está na região, não numa central distante.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Proteção patrimonial ativa",
-    desc: "Seleção de hóspede, vistoria fotográfica, política de cobrança por dano e manutenção preventiva contra maresia protegem o valor do imóvel no longo prazo, que é o que sustenta o retorno do investimento.",
+    desc: "Você avisa pela área exclusiva e o período fica reservado.",
+    photo: "/photos/area-do-proprietario.jpg",
   },
 ];
 
@@ -88,57 +57,32 @@ const COMPARISON_ROWS = [
     gestao: "Repasse direto à sua conta, com relatório em tempo real",
   },
   {
-    criterio: "Manutenção e limpeza",
-    sozinho: "Rede de terceiros a contratar e supervisionar",
-    gestao: "Equipe própria local e padronizada",
-  },
-  {
     criterio: "Proteção contra danos",
     sozinho: "Sem checklist formal de vistoria",
     gestao: "Vistoria fotográfica de entrada e saída",
-  },
-  {
-    criterio: "Tempo dedicado pelo proprietário",
-    sozinho: "Alto: mensagens, check-in, limpeza, preço",
-    gestao: "Baixo: acompanhamento pela área exclusiva",
-  },
-  {
-    criterio: "Uso próprio do imóvel",
-    sozinho: "Livre, mas sem controle da ocupação perdida",
-    gestao: "Reservado sem burocracia, com calendário bloqueado",
   },
 ];
 
 const SERVICES = [
   {
-    icon: Hammer,
     title: "Montagem e decoração",
-    desc: "Da marcenaria sob medida à instalação elétrica, pintura e decoração. Você entrega as chaves, nós entregamos o flat pronto para receber hóspedes.",
+    desc: "Marcenaria, elétrica, pintura e decoração: o flat sai pronto.",
+    photo: "/photos/projeto-arquitetura.jpg",
   },
   {
-    icon: CalendarCheck,
-    title: "Gestão de reservas e canais",
-    desc: "Anúncios profissionais e fotos atrativas em Airbnb, Booking, Decolar.com e Google VR, com precificação automatizada.",
+    title: "Reservas e canais",
+    desc: "Airbnb, Booking, Decolar e Google, com calendário único.",
+    photo: "/photos/site-reservas-diretas.jpg",
   },
   {
-    icon: TrendingUp,
-    title: "Precificação dinâmica",
-    desc: "Tarifas ajustadas conforme a sazonalidade, a demanda e a concorrência.",
+    title: "Atendimento ao hóspede",
+    desc: "Check-in, suporte, limpeza e enxoval por equipe local.",
+    photo: "/photos/rodrigo-rosana-013.jpg",
   },
   {
-    icon: Megaphone,
-    title: "Marketing digital que vende",
-    desc: "Tráfego pago, SEO local e redes sociais para manter seu imóvel sempre reservado.",
-  },
-  {
-    icon: Headphones,
-    title: "Atendimento completo",
-    desc: "Check-in, suporte durante a estadia, limpeza e gestão do enxoval: tudo sob nosso controle para garantir nota máxima.",
-  },
-  {
-    icon: BarChart3,
     title: "Área do proprietário",
-    desc: "Reservas, receitas e repasses acompanhados em tempo real.",
+    desc: "Reservas, receitas e repasses em tempo real.",
+    photo: "/photos/para-proprietarios-hero.jpg",
   },
 ];
 
@@ -165,256 +109,207 @@ const STEPS = [
   },
 ];
 
-const DESTINATIONS: { slug: string; name: string; photo: string; href?: string }[] = [
-  { slug: "dest-muro-alto", name: "Muro Alto", photo: "/photos/destino-muro-alto.jpg" },
-  { slug: "dest-porto", name: "Porto de Galinhas", photo: "/photos/destino-porto-de-galinhas.jpg", href: "/porto-de-galinhas" },
-  { slug: "dest-tamandare", name: "Tamandaré", photo: "/photos/destino-tamandare.webp", href: "/tamandare-e-carneiros" },
-  { slug: "dest-carneiros", name: "Praia dos Carneiros", photo: "/photos/destino-carneiros.webp", href: "/tamandare-e-carneiros" },
-];
+// Um flat de cada praia (ids do motor da Ayrton): Porto, Tamandaré e Carneiros.
+const FEATURED = [11, 4, 10]
+  .map((id) => FLATS.find((f) => f.id === id))
+  .filter((f): f is NonNullable<typeof f> => Boolean(f));
 
-const CHANNELS = ["Airbnb", "Booking.com", "Decolar/Despegar", "Google Vacation Rentals"];
+
+const Eyebrow = ({ children }: { children: React.ReactNode }) => (
+  <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-orange">
+    {children}
+  </p>
+);
+
+const H2 = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => (
+  <h2 className={`font-heading text-[30px] leading-[1.15] tracking-tight text-navy sm:text-[40px] ${className}`}>
+    {children}
+  </h2>
+);
+
+const Accent = ({ children }: { children: React.ReactNode }) => (
+  <span className="text-orange">{children}</span>
+);
+
+const LINK_CLS =
+  "border-b border-navy pb-0.5 text-[13px] font-semibold uppercase tracking-[0.12em] text-navy hover:border-orange hover:text-orange";
 
 export default function HomePage() {
   return (
     <>
       <Header />
-      <main>
-        {/* Hero, full-bleed, vídeo fixo na tela */}
-        <ParallaxHero
-          video={<HeroVideo src="/videos/hero.mp4" />}
-        >
-          <div className="hero-enter relative mx-auto w-full max-w-brand px-6 pb-10 text-white sm:pb-16">
-            <p className="mb-4 text-[18px] font-medium uppercase tracking-[0.14em] text-white">
-              Gestão de imóveis por temporada
-            </p>
-            <h1 className="mb-6 max-w-3xl font-heading text-[33px] leading-[1.15] sm:text-[43px] lg:text-[51px]">
-              A solução{" "}
-              <span className="font-script text-[1.1em] leading-none text-white">
-                definitiva
-              </span>{" "}
-              para gestão de locações por temporada.
-            </h1>
-            <p className="mb-8 max-w-2xl text-[19px] leading-relaxed text-white/85 sm:text-[22px]">
-              25 anos de experiência a serviço de sua propriedade. Maximize
-              seus ganhos com uma administração profissional, locações
-              seguras e alta ocupação, sem se preocupar com a rotina do dia
-              a dia.
-            </p>
-            <div className="flex flex-wrap gap-4">
-              <Link
-                href="/para-proprietarios#lead-form"
-                className="bg-orange px-7 py-4 text-[21px] text-white hover:bg-orange/90"
-              >
-                Quero rentabilizar meu imóvel
-              </Link>
-              <Link
-                href="/gestao-de-imoveis"
-                className="border border-white/70 px-7 py-4 text-[21px] text-white hover:bg-white/10"
-              >
-                Conhecer nossa gestão
-              </Link>
+      <main className="text-[16px] leading-relaxed">
+        {/* Hero */}
+        <section className="mx-auto max-w-brand px-4 pt-4 sm:px-6 sm:pt-6">
+          <div className="relative overflow-hidden rounded-[10px]">
+            <div className="absolute inset-0">
+              <ImageSlot src="/photos/hero-por-do-sol.webp" placeholder="Pôr do sol na praia com espreguiçadeira e coqueiros" priority objectPosition="60% center" />
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-r from-surface/70 via-surface/25 to-transparent" />
+
+            <div className="hero-enter relative flex min-h-[400px] flex-col justify-center px-6 py-16 text-ink sm:min-h-[460px] sm:px-14">
+              <h1 className="mb-5 max-w-xl font-heading text-[44px] leading-[1.02] sm:text-[68px]">
+                Descubra o litoral em sua melhor versão
+              </h1>
+              <p className="max-w-md text-[17px] text-ink sm:text-[19px]">
+                Flats exclusivos para curtir o paraíso com conforto, privacidade e liberdade.
+              </p>
             </div>
           </div>
-        </ParallaxHero>
 
-        {/* Locação eficiente + Cuidamos de todo o processo */}
-        <section className="mx-auto grid max-w-brand grid-cols-1 gap-14 px-6 py-20 sm:grid-cols-2">
-          <Reveal>
-            <h2 className="mb-4 font-heading text-[32px] text-navy sm:text-[37px]">
-              Locação eficiente e segura para o seu imóvel.
-            </h2>
-            <p className="text-[24px] leading-relaxed text-ink-soft">
-              Cuidamos de tudo pra você: reservas em tempo real, atendimento
-              24h aos hóspedes e um controle de qualidade que garante sua
-              tranquilidade.
-            </p>
-          </Reveal>
-          <Reveal delay={0.08}>
-            <h2 className="mb-4 font-heading text-[32px] text-navy sm:text-[37px]">
-              Cuidamos de todo o processo.
-            </h2>
-            <p className="text-[24px] leading-relaxed text-ink-soft">
-              Vendemos, acompanhamos a obra, ajudamos com o registro no
-              cartório, montamos o projeto de decoração e administramos seu
-              imóvel.
-            </p>
-          </Reveal>
+          <div className="relative z-10 -mt-10 px-2 sm:-mt-12 sm:px-8">
+            <BookingSearch />
+          </div>
         </section>
 
-        {/* Autoridade */}
-        <section className="border-b border-border bg-surface-alt">
-          <Reveal className="mx-auto flex max-w-brand flex-col items-center gap-10 px-6 py-14 text-center">
-            <p className="max-w-[760px] text-[26px] leading-relaxed text-white/70">
-              <strong className="font-normal text-white">
-                25 anos de experiência em hotelaria
-              </strong>{" "}
-              no litoral de Pernambuco, à frente da gestão de propriedades por
-              temporada em Porto de Galinhas e região.
-            </p>
-            <div className="flex flex-wrap justify-center gap-x-14 gap-y-8">
-              <div>
-                <div className="font-heading text-[39px] text-white">25 anos</div>
-                <div className="text-[20px] text-white/70">
-                  de experiência em hotelaria
-                </div>
-              </div>
-              <div>
-                <div className="font-heading text-[39px] text-white">4</div>
-                <div className="text-[20px] text-white/70">
-                  destinos atendidos no litoral
-                </div>
-              </div>
-              <div>
-                <div className="font-heading text-[39px] text-white">4</div>
-                <div className="text-[20px] text-white/70">
-                  canais de distribuição integrados
-                </div>
-              </div>
-            </div>
+        {/* Flats em destaque */}
+        <section className="mx-auto max-w-brand px-6 py-16">
+          <Reveal className="mb-8 flex flex-wrap items-end justify-between gap-4">
+            <H2 className="!text-[32px] sm:!text-[40px]">Nossos flats em destaque</H2>
+            <Link href="/flats" className={LINK_CLS}>
+              Ver todos os flats →
+            </Link>
           </Reveal>
-        </section>
-
-        {/* Quebra de objeções: gestão completa */}
-        <section className="mx-auto max-w-brand px-6 py-20">
-          <Reveal className="mx-auto mb-14 max-w-[680px] text-center">
-            <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-orange">
-              Gestão completa, sem letras miúdas
-            </p>
-            <h2 className="font-heading text-[37px] text-navy sm:text-[48px]">
-              Como funciona a gestão completa, do repasse à vistoria
-            </h2>
-          </Reveal>
-          <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
-            {FULL_SERVICE.map((item, i) => (
-              <Reveal key={item.title} delay={i * 0.08} className="border-t border-orange pt-6">
-                <item.icon className="mb-3.5 h-6 w-6 text-orange" aria-hidden />
-                <h3 className="mb-2 font-heading text-[24px] text-navy">
-                  {item.title}
-                </h3>
-                <p className="text-[21px] leading-relaxed text-ink-soft">
-                  {item.desc}
-                </p>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+            {FEATURED.map((flat, i) => (
+              <Reveal key={flat.id} delay={i * 0.06}>
+                <FlatCard flat={flat} />
               </Reveal>
             ))}
           </div>
         </section>
 
-        {/* Compromisso */}
-        <Reveal className="mx-auto max-w-[780px] px-6 pt-28 pb-4 text-center">
-          <h2 className="mb-8 font-heading text-[39px] leading-tight text-navy sm:text-[50px]">
-            Mais que uma simples{" "}
-            <span className="font-script text-[1.3em] text-orange">
-              administradora
-            </span>
-          </h2>
-          <p className="mb-5 text-[26px] leading-[1.75] text-ink-soft">
-            Queremos que seu imóvel gere renda de forma segura e constante, sem
-            preocupações para você.
-          </p>
-          <p className="mb-5 text-[26px] leading-[1.75] text-ink-soft">
-            Cuidamos de todo o processo: divulgação profissional nas
-            principais plataformas, seleção criteriosa de hóspedes, check-in
-            e check-out, limpeza e suporte 24 horas.
-          </p>
-          <p className="mb-5 text-[26px] leading-[1.75] text-ink-soft">
-            Nosso objetivo é aumentar seus lucros e valorizar o seu patrimônio.
-          </p>
-          <p className="text-[26px] leading-[1.75] text-ink-soft">
-            <strong className="font-normal text-navy">
-              A Meu Flat na Praia cuida da locação de curta temporada no
-              litoral.
-            </strong>
-            <br />
-            Vamos além da gestão de reservas: trabalhamos junto com você para
-            transformar seu imóvel em uma fonte de renda estável, sem
-            preocupação.
-          </p>
-        </Reveal>
+        {/* Gestão completa */}
+        <section className="mx-auto max-w-brand px-6 pb-20">
+          <Reveal className="mb-10 max-w-2xl">
+            <Eyebrow>Gestão completa</Eyebrow>
+            <H2>
+              Do repasse à vistoria, <Accent>tudo às claras.</Accent>
+            </H2>
+          </Reveal>
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {FULL_SERVICE.map((item, i) => (
+              <Reveal key={item.title} delay={i * 0.06}>
+                <div className="relative mb-4 h-[260px] overflow-hidden rounded-[10px]">
+                  <ImageSlot src={item.photo} placeholder={item.title} />
+                </div>
+                <h3 className="mb-1 font-heading text-[21px] text-navy">{item.title}</h3>
+                <p className="text-[15px] text-ink-soft">{item.desc}</p>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+
+        {/* Montagem */}
+        <section className="mx-auto max-w-brand px-6 pb-20">
+          <div className="overflow-hidden rounded-3xl bg-sand">
+            <div className="relative h-[300px] sm:h-[460px]">
+              <ImageSlot
+                src="/photos/flat-decorado-quarto.jpg"
+                placeholder="Flat decorado e mobiliado após a montagem"
+              />
+            </div>
+            <div className="grid grid-cols-3 gap-2 px-2 pt-2 sm:gap-3 sm:px-3 sm:pt-3">
+              {[
+                ["/photos/marcenaria.jpg", "Projeto de marcenaria"],
+                ["/photos/pintura-decoracao.jpg", "Projeto de design"],
+                ["/photos/projeto-iluminacao.jpg", "Projeto de iluminação"],
+              ].map(([src, alt]) => (
+                <div key={src} className="relative h-[110px] overflow-hidden rounded-xl sm:h-[200px]">
+                  <ImageSlot src={src} placeholder={alt} />
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-dark/80 to-transparent px-3 pb-2 pt-8 text-left text-[12px] font-semibold text-white sm:px-4 sm:pb-3 sm:text-[15px]">
+                    {alt}
+                  </div>
+                </div>
+              ))}
+            </div>
+            <Reveal className="p-8 sm:p-12">
+              <Eyebrow>Montagem e decoração</Eyebrow>
+              <H2 className="mb-4 max-w-3xl">
+                Você entrega as chaves. <Accent>Nós entregamos o flat pronto.</Accent>
+              </H2>
+              <Link href="/montagem-de-flats" className={LINK_CLS}>
+                Conhecer a montagem →
+              </Link>
+            </Reveal>
+          </div>
+        </section>
+
+        {/* Promessa */}
+        <section className="bg-navy">
+          <Reveal className="mx-auto max-w-3xl px-6 py-20 text-center">
+            <p className="font-heading text-[28px] leading-snug text-white sm:text-[38px]">
+              “Você entrega as chaves. A gente entrega <span className="text-orange-light">resultado</span>.”
+            </p>
+            <p className="mt-5 text-[12px] font-semibold uppercase tracking-[0.18em] text-white/60">
+              Diagnóstico · Preparação · Publicação · Operação
+            </p>
+          </Reveal>
+        </section>
 
         {/* Soluções */}
-        <section className="mx-auto max-w-brand px-6 py-16 pb-24">
-          <Reveal className="mx-auto mb-14 max-w-[640px] text-center">
-            <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-orange">
-              Soluções completas
-            </p>
-            <h2 className="font-heading text-[37px] text-navy sm:text-[48px]">
-              Da preparação do imóvel à reserva confirmada
-            </h2>
+        <section className="mx-auto max-w-brand px-6 py-20">
+          <Reveal className="mb-10 max-w-2xl">
+            <Eyebrow>Soluções completas</Eyebrow>
+            <H2>
+              Da preparação à <Accent>reserva confirmada.</Accent>
+            </H2>
           </Reveal>
-          <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             {SERVICES.map((service, i) => (
-              <Reveal key={service.title} delay={i * 0.08} className="border-t border-orange pt-6">
-                <service.icon className="mb-4 h-6 w-6 text-orange" aria-hidden />
-                <h3 className="mb-2 font-heading text-[26px] text-navy">
-                  {service.title}
-                </h3>
-                <p className="text-[23px] leading-relaxed text-ink-soft">
-                  {service.desc}
-                </p>
+              <Reveal key={service.title} delay={i * 0.06} className="relative h-[340px] overflow-hidden rounded-[10px]">
+                <ImageSlot src={service.photo} placeholder={service.title} />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/10 to-transparent" />
+                <div className="absolute bottom-0 left-0 p-6 text-white">
+                  <h3 className="mb-1 font-heading text-[24px]">{service.title}</h3>
+                  <p className="text-[15px] text-white/85">{service.desc}</p>
+                </div>
               </Reveal>
             ))}
           </div>
         </section>
 
-        {/* Diferenciais competitivos */}
-        <section className="mx-auto max-w-brand px-6 py-16 pb-4">
-          <Reveal className="mx-auto mb-14 max-w-[640px] text-center">
-            <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-orange">
-              Por que a Meu Flat na Praia
-            </p>
-            <h2 className="font-heading text-[37px] text-navy sm:text-[48px]">
-              Tecnologia, equipe local e proteção patrimonial em um só contrato
-            </h2>
+        {/* Como funciona */}
+        <section className="mx-auto max-w-brand px-6 pb-20">
+          <Reveal className="mb-10 max-w-2xl">
+            <Eyebrow>Como funciona</Eyebrow>
+            <H2>
+              Quatro passos, <Accent>nenhuma surpresa.</Accent>
+            </H2>
           </Reveal>
-          <div className="grid grid-cols-1 gap-10 sm:grid-cols-3">
-            {DIFFERENTIATORS.map((item, i) => (
-              <Reveal key={item.title} delay={i * 0.08} className="border-t border-orange pt-6">
-                <item.icon className="mb-3.5 h-6 w-6 text-orange" aria-hidden />
-                <h3 className="mb-2 font-heading text-[26px] text-navy">
-                  {item.title}
-                </h3>
-                <p className="text-[23px] leading-relaxed text-ink-soft">
-                  {item.desc}
-                </p>
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {STEPS.map((step, i) => (
+              <Reveal key={step.n} delay={i * 0.06} className="rounded-[10px] border border-border bg-card p-6">
+                <div className="mb-3 font-heading text-[28px] text-orange">{step.n}</div>
+                <h3 className="mb-1 text-[18px] font-semibold text-navy">{step.title}</h3>
+                <p className="text-[15px] text-ink-soft">{step.desc}</p>
               </Reveal>
             ))}
           </div>
         </section>
 
-        {/* Tabela comparativa */}
-        <section className="mx-auto max-w-brand px-6 py-16 pb-24">
-          <Reveal className="mx-auto mb-10 max-w-[680px] text-center">
-            <h2 className="font-heading text-[31px] text-navy sm:text-[35px]">
-              Gerenciar sozinho vs. gerir com a Meu Flat na Praia
-            </h2>
+        {/* Comparativo */}
+        <section className="mx-auto max-w-brand px-6 pb-20">
+          <Reveal className="mb-8 max-w-2xl">
+            <H2>
+              Gerenciar sozinho <Accent>ou com a Meu Flat na Praia?</Accent>
+            </H2>
           </Reveal>
-          <Reveal className="overflow-x-auto">
-            <table className="w-full min-w-[640px] border-collapse border border-border text-left text-[20px]">
+          <Reveal className="overflow-x-auto rounded-[10px] border border-border bg-card">
+            <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
               <thead>
-                <tr className="bg-surface-alt text-white">
-                  <th className="border border-border px-5 py-4 font-heading text-[21px] font-normal">
-                    Critério
-                  </th>
-                  <th className="border border-border px-5 py-4 font-heading text-[21px] font-normal">
-                    Gerenciar sozinho
-                  </th>
-                  <th className="border border-border px-5 py-4 font-heading text-[21px] font-normal text-orange-light">
-                    Gerir com a Meu Flat na Praia
-                  </th>
+                <tr className="bg-navy text-white">
+                  <th className="px-5 py-4 font-semibold">Critério</th>
+                  <th className="px-5 py-4 font-semibold">Gerenciar sozinho</th>
+                  <th className="px-5 py-4 font-semibold text-orange-light">Com a Meu Flat na Praia</th>
                 </tr>
               </thead>
               <tbody>
                 {COMPARISON_ROWS.map((row) => (
-                  <tr key={row.criterio}>
-                    <td className="border border-border px-5 py-4 font-medium text-navy">
-                      {row.criterio}
-                    </td>
-                    <td className="border border-border px-5 py-4 text-ink-soft">
-                      {row.sozinho}
-                    </td>
-                    <td className="border border-border bg-surface-alt/[0.03] px-5 py-4 text-ink">
-                      {row.gestao}
-                    </td>
+                  <tr key={row.criterio} className="border-t border-border">
+                    <td className="px-5 py-4 font-medium text-navy">{row.criterio}</td>
+                    <td className="px-5 py-4 text-ink-soft">{row.sozinho}</td>
+                    <td className="bg-sand/60 px-5 py-4 text-ink">{row.gestao}</td>
                   </tr>
                 ))}
               </tbody>
@@ -422,253 +317,79 @@ export default function HomePage() {
           </Reveal>
         </section>
 
-        {/* Como funciona */}
-        <section className="border-y border-border bg-surface-alt">
-          <div className="mx-auto max-w-brand px-6 py-24">
-            <Reveal className="mx-auto mb-14 max-w-[640px] text-center">
-              <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-white">
-                Como funciona
-              </p>
-              <h2 className="font-heading text-[37px] text-white sm:text-[48px]">
-                Você entrega as chaves. A gente entrega resultado.
-              </h2>
-            </Reveal>
-            <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-8">
-              {STEPS.map((step, i) => (
-                <Reveal key={step.n} delay={i * 0.08}>
-                  <div className="mb-3 font-heading text-[25px] text-white">
-                    {step.n}
-                  </div>
-                  <h3 className="mb-2 font-heading text-[26px] text-white">
-                    {step.title}
-                  </h3>
-                  <p className="text-[23px] leading-relaxed text-white/70">
-                    {step.desc}
-                  </p>
-                </Reveal>
-              ))}
+        {/* Transparência */}
+        <section className="mx-auto max-w-brand px-6 pb-20">
+          <div className="grid overflow-hidden rounded-3xl bg-sand lg:grid-cols-2">
+            <div className="relative h-[280px] lg:h-auto lg:min-h-[420px]">
+              <ImageSlot
+                src="/photos/transparencia-financeira.jpg"
+                placeholder="Acompanhamento financeiro das reservas e repasses"
+                objectPosition="center 25%"
+              />
             </div>
-          </div>
-        </section>
-
-        <section className="px-6 pb-14 pt-24 text-center">
-          <Reveal className="mx-auto max-w-[760px]">
-            <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-orange">
-              Montagem e decoração completa
-            </p>
-            <h2 className="font-heading text-[37px] text-navy sm:text-[48px]">
-              Do projeto de arquitetura ao flat pronto para hospedar.
-            </h2>
-          </Reveal>
-        </section>
-        <section className="relative h-[100vh] min-h-[750px]">
-          <div className="sticky top-0 h-[70vh] min-h-[500px] overflow-hidden">
-            <ImageSlot
-              src="/photos/flat-decorado-quarto.jpg"
-              placeholder="Flat decorado e mobiliado após a montagem"
-            />
-            <div className="absolute inset-0 bg-navy/10" />
-            <div className="absolute inset-0 bg-gradient-to-r from-navy/65 via-navy/20 to-transparent" />
-            <Reveal className="relative mx-auto flex h-full max-w-brand items-center px-6">
-              <div className="max-w-xl text-white">
-                <p className="mb-4 text-[24px] leading-relaxed text-white/85">
-                  Cuidamos de todo o processo de montagem: projeto de
-                  arquitetura e ambientação, marcenaria sob medida, instalação
-                  elétrica e pintura, executados por equipe própria.
-                </p>
-                <p className="mb-7 text-[24px] leading-relaxed text-white/85">
-                  Você entrega as chaves. Nós entregamos o flat decorado,
-                  fotografado e pronto para receber hóspedes.
-                </p>
-                <Link
-                  href="/montagem-de-flats"
-                  className="border-b border-white/70 pb-0.5 text-[23px] text-white hover:border-orange-light hover:text-orange-light"
-                >
-                  Conhecer o serviço de montagem →
-                </Link>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-
-        <section className="px-6 pb-14 pt-24 text-center">
-          <Reveal className="mx-auto max-w-[760px]">
-            <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-orange">
-              Transparência financeira
-            </p>
-            <h2 className="font-heading text-[37px] text-navy sm:text-[48px]">
-              Os pagamentos das reservas são feitos diretamente ao proprietário.
-            </h2>
-          </Reveal>
-        </section>
-        <section className="relative h-[100vh] min-h-[750px]">
-          <div className="sticky top-0 h-[70vh] min-h-[500px] overflow-hidden">
-            <ImageSlot
-              src="/photos/transparencia-financeira.jpg"
-              placeholder="Acompanhamento financeiro das reservas e repasses"
-              objectPosition="center 25%"
-            />
-            <div className="absolute inset-0 bg-navy/30" />
-            <div className="absolute inset-0 bg-gradient-to-r from-navy/75 via-navy/30 to-transparent" />
-            <Reveal className="relative mx-auto flex h-full max-w-brand items-center px-6">
-              <div className="max-w-xl text-white">
-                <p className="mb-4 text-[24px] leading-relaxed text-white/85">
-                  O valor de cada reserva cai diretamente na conta cadastrada
-                  pelo proprietário. A Meu Flat na Praia não recebe nem retém
-                  nenhum valor das hospedagens.
-                </p>
-                <p className="text-[24px] leading-relaxed text-white/85">
-                  Você acompanha reservas, ocupação e repasses em tempo real pela
-                  área exclusiva do proprietário.
-                </p>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-
-        {/* Destinos */}
-        <section className="border-y border-border bg-surface-alt">
-          <div className="mx-auto max-w-brand px-6 py-24">
-            <Reveal className="mx-auto mb-14 max-w-[760px] text-center">
-              <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-white">
-                Onde atuamos
-              </p>
-              <h2 className="mb-5 font-heading text-[37px] text-white sm:text-[48px]">
-                Destinos atendidos no litoral de Pernambuco
-              </h2>
-              <p className="text-[23px] leading-relaxed text-white/70">
-                Porto de Galinhas, Tamandaré e Praia dos Carneiros têm
-                dinâmicas de mercado e perfil de hóspede bem diferentes.
-                Gerir um flat nessas praias exige conhecimento local: saber
-                a agenda de eventos, ter uma rede de manutenção de confiança
-                e entender a diária média que cada destino sustenta.
+            <Reveal className="p-8 sm:p-12">
+              <Eyebrow>Transparência financeira</Eyebrow>
+              <H2 className="mb-4">
+                O pagamento das reservas vai <Accent>direto para você.</Accent>
+              </H2>
+              <p className="text-[17px] text-ink-soft">
+                O valor de cada reserva cai na conta do proprietário. Nós não recebemos nem retemos nada.
               </p>
             </Reveal>
-            <div className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-5">
-              {DESTINATIONS.map((dest, i) => {
-                const card = (
-                  <div className="relative block h-[280px] overflow-hidden">
-                    <ImageSlot src={dest.photo} placeholder={dest.name} />
-                    <div className="absolute inset-0 bg-gradient-to-t from-navy/75 via-navy/0 to-transparent" />
-                    <div className="absolute bottom-0 left-0 p-5 font-heading text-[26px] text-white">
-                      {dest.name}
-                    </div>
-                  </div>
-                );
-                return (
-                  <Reveal key={dest.slug} delay={i * 0.08}>
-                    {dest.href ? (
-                      <Link href={dest.href} className="group">
-                        {card}
-                      </Link>
-                    ) : (
-                      card
-                    )}
-                  </Reveal>
-                );
-              })}
-            </div>
           </div>
         </section>
-
-        {/* Canais */}
-        <Reveal className="mx-auto max-w-brand px-6 py-20 text-center">
-          <p className="mb-6 text-[20px] font-medium uppercase tracking-[0.14em] text-orange">
-            Distribuição multicanal
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            {CHANNELS.map((channel) => (
-              <span
-                key={channel}
-                className="border border-border px-6 py-3 font-heading text-[23px] text-navy"
-              >
-                {channel}
-              </span>
-            ))}
-          </div>
-        </Reveal>
 
         {/* Equipe */}
-        <section className="border-y border-border bg-surface-alt">
-          <div className="mx-auto max-w-brand px-6 py-24">
-            <Reveal className="mx-auto mb-14 max-w-[640px] text-center">
-              <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-white">
-                Quem administra
-              </p>
-              <h2 className="font-heading text-[37px] text-white sm:text-[48px]">
-                Uma operação conduzida por quem entende o mercado
-              </h2>
-            </Reveal>
-            <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-10">
-              <Reveal className="flex items-start gap-5">
-                <div className="relative h-22 w-22 shrink-0 overflow-hidden rounded-full">
-                  <ImageSlot
-                    src="/photos/rodrigo-montenegro.jpg"
-                    placeholder="Rodrigo Montenegro"
-                    shape="circle"
-                    objectPosition="center 20%"
-                  />
+        <section className="mx-auto max-w-brand px-6 pb-20">
+          <Reveal className="mb-10 max-w-2xl">
+            <Eyebrow>Quem administra</Eyebrow>
+            <H2>
+              Conduzida por quem <Accent>entende o mercado.</Accent>
+            </H2>
+          </Reveal>
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+            {TEAM.map((p, i) => (
+              <Reveal
+                key={p.name}
+                delay={i * 0.08}
+                className="flex items-start gap-5 rounded-[10px] border border-border bg-card p-6"
+              >
+                <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full">
+                  <ImageSlot src={p.photo} placeholder={p.name} shape="circle" objectPosition="center 20%" />
                 </div>
                 <div>
-                  <h3 className="mb-0.5 font-heading text-[26px] text-white">
-                    Rodrigo Montenegro
-                  </h3>
-                  <p className="mb-2 text-[20px] font-medium text-white">
-                    Corretor de imóveis · CRECI-PE 16191
-                  </p>
-                  <p className="text-[22px] leading-relaxed text-white/70">
-                    25 anos de experiência em hotelaria, ex-gerente de
-                    resorts em Porto de Galinhas (Enotel, Solar, Village).
-                    Especialista em investimento imobiliário no litoral.
-                  </p>
+                  <h3 className="font-heading text-[22px] text-navy">{p.name}</h3>
+                  <p className="mb-2 text-[14px] font-medium text-orange">{p.role}</p>
+                  <p className="text-[15px] text-ink-soft">{p.bio}</p>
                 </div>
               </Reveal>
-              <Reveal delay={0.1} className="flex items-start gap-5">
-                <div className="relative h-22 w-22 shrink-0 overflow-hidden rounded-full">
-                  <ImageSlot
-                    src="/photos/rosana-costa.jpg"
-                    placeholder="Rosana Costa"
-                    shape="circle"
-                    objectPosition="center 20%"
-                  />
-                </div>
-                <div>
-                  <h3 className="mb-0.5 font-heading text-[26px] text-white">
-                    Rosana Costa
-                  </h3>
-                  <p className="mb-2 text-[20px] font-medium text-white">
-                    Administradora
-                  </p>
-                  <p className="text-[22px] leading-relaxed text-white/70">
-                    Mais de 20 anos em gestão de equipes na indústria
-                    farmacêutica no Nordeste. Responsável pelos projetos de
-                    decoração dos imóveis administrados.
-                  </p>
-                </div>
-              </Reveal>
-            </div>
+            ))}
           </div>
         </section>
 
         {/* CTA final */}
-        <section className="bg-navy">
-          <Reveal className="mx-auto max-w-brand px-6 py-24 text-center">
-            <h2 className="mb-4 font-heading text-[39px] text-white sm:text-[52px]">
-              Quer saber quanto seu{" "}
-              <span className="font-script text-[1.3em] text-white">
-                imóvel
-              </span>{" "}
-              pode gerar?
+        <section className="mx-auto max-w-brand px-6 pb-24">
+          <Reveal className="rounded-3xl bg-navy px-6 py-16 text-center">
+            <h2 className="mb-4 font-heading text-[32px] leading-tight text-white sm:text-[46px]">
+              Quer saber quanto seu imóvel <span className="text-orange-light">pode gerar?</span>
             </h2>
-            <p className="mx-auto mb-8 max-w-[560px] text-[25px] text-footer-text">
+            <p className="mx-auto mb-8 max-w-[560px] text-[17px] text-footer-text">
               Fale com nossa equipe e receba uma avaliação sem compromisso.
             </p>
-            <Link
-              href="/para-proprietarios#lead-form"
-              className="inline-block bg-orange px-8 py-4 text-[23px] text-white hover:bg-orange/90"
-            >
-              Quero rentabilizar meu imóvel
-            </Link>
+            <div className="flex flex-wrap justify-center gap-3">
+              <Link
+                href="/para-proprietarios#lead-form"
+                className="rounded-[24px] bg-orange px-8 py-3.5 text-[16px] font-medium text-white hover:bg-orange/90"
+              >
+                Quero rentabilizar meu imóvel
+              </Link>
+              <a
+                href="https://wa.me/5581994869792"
+                className="rounded-[24px] border border-white/40 px-8 py-3.5 text-[16px] font-medium text-white hover:bg-white/10"
+              >
+                Falar no WhatsApp
+              </a>
+            </div>
           </Reveal>
         </section>
       </main>
@@ -676,3 +397,18 @@ export default function HomePage() {
     </>
   );
 }
+
+const TEAM = [
+  {
+    photo: "/photos/rodrigo-montenegro.jpg",
+    name: "Rodrigo Montenegro",
+    role: "Corretor de imóveis · CRECI-PE 16191",
+    bio: "25 anos de experiência em hotelaria, ex-gerente de resorts em Porto de Galinhas (Enotel, Solar, Village). Especialista em investimento imobiliário no litoral.",
+  },
+  {
+    photo: "/photos/rosana-costa.jpg",
+    name: "Rosana Costa",
+    role: "Administradora",
+    bio: "Mais de 20 anos em gestão de equipes na indústria farmacêutica no Nordeste. Responsável pelos projetos de decoração dos imóveis administrados.",
+  },
+];

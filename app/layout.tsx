@@ -1,24 +1,18 @@
 import type { Metadata } from "next";
-import { Poppins, Inter, Alex_Brush } from "next/font/google";
+import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import { SITE_URL } from "@/lib/site";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
+const prata = Cormorant_Garamond({
+  variable: "--font-prata",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["500", "600"],
 });
 
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
-
-const script = Alex_Brush({
-  variable: "--font-script",
-  subsets: ["latin"],
-  weight: ["400"],
+  weight: ["400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -93,7 +87,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${poppins.variable} ${inter.variable} ${script.variable}`}
+      className={`${prata.variable} ${inter.variable}`}
     >
       <body className="flex min-h-screen flex-col font-sans text-ink antialiased">
         <script

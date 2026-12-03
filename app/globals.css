@@ -1,24 +1,34 @@
 @import "tailwindcss";
 
 @theme {
-  /* Paleta: azul #064071 + laranja #FF4B01 */
-  --color-navy: #064071;
-  --color-navy-dark: #042c4e;
-  --color-orange: #ff4b01;
-  --color-orange-light: #ff8a57;
-  --color-ink: #0b2a47;
-  --color-ink-soft: #35536e;
-  --color-surface: #f4f8fc;
-  --color-surface-alt: #064071;
-  --color-border: #cfdeec;
-  --color-footer-text: #c9dbed;
-  --color-footer-text-dim: #8fb0cf;
+  /* Fonte dos títulos: Cormorant Garamond 500. Raios: cards 10px, botões 24px, busca 28px.
+     Paleta ativa: Opção 4 Pearl & Bronze (pérola #F7F3EE, taupe #8E7C6C, bronze #B57F46, grafite #231E1A).
+     Opção 3 Atlantic Signature (azul-petróleo #163A43, areia #EBDCCB, creme #FAF7F2, dourado #A78654).
+     Opção 2 Cashmere & Stone: navy #4a3a32, navy-dark #342720, orange #8f6d4a, orange-light #c9a57f, ink #2e241f,
+     ink-soft #5e5048, surface #f7f2e8, border #d8cfc2, sand #ece4d6, card #fcf9f3, footer-text #e4dbcf, dim #b3a597.
+     Opção 1 Emerald Resort (verde #113B34, creme #F4EFE6, dourado #C8A46A, grafite #1E2422): navy #113b34,
+     navy-dark #0b2a25, orange #a8823f, orange-light #c8a46a, ink #1e2422, ink-soft #4a5652, surface #f4efe6,
+     surface-alt #113b34, border #ddd3bf, sand #ebe3d3, card #fbf8f2, footer-text #d6e0dc, dim #98b0a8 */
+  --color-navy: #231e1a;
+  --color-navy-dark: #15110f;
+  --color-orange: #a8723a;
+  --color-orange-light: #d6a366;
+  --color-ink: #231e1a;
+  --color-ink-soft: #6b5d51;
+  --color-surface: #f7f3ee;
+  --color-surface-alt: #231e1a;
+  --color-border: #e2d9cf;
+  --color-footer-text: #ddd3c8;
+  --color-footer-text-dim: #a5978a;
 
-  --font-heading: var(--font-poppins), system-ui, sans-serif;
+  --font-heading: var(--font-prata), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-script: var(--font-script), cursive;
 
-  --radius-brand: 0px;
+  --radius-brand: 10px;
+  --color-bronze: #b57f46;
+  --color-brown: #4a3325;
+  --color-sand: #efe8df;
+  --color-card: #fbf9f6;
 
   --container-brand: 1240px;
 }
@@ -118,5 +128,16 @@ select:-webkit-autofill {
   }
   body > main form {
     text-align: left;
+  }
+  /* Texto corrido (descrição do flat, comodidades): alinhado à esquerda. */
+  body > main .text-flow {
+    text-align: left;
+  }
+  body > main .text-flow .flex.items-start {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  body > main .text-flow svg {
+    margin-inline: 0;
   }
 }

@@ -41,7 +41,7 @@ export const GUIAS: Guia[] = [
       "Administração de flats e Airbnb em Porto de Galinhas, Tamandaré e Carneiros: 20% sobre o valor líquido, sem fidelidade, com repasse direto ao proprietário.",
     h1: "Administradora de Airbnb em Porto de Galinhas",
     intro:
-      "A Meu Flat na Praia administra flats e apartamentos de temporada em Porto de Galinhas, Muro Alto, Tamandaré e Praia dos Carneiros. Cuidamos de tudo o que acontece entre o anúncio e o repasse: reservas, preço, atendimento, limpeza, vistoria e prestação de contas. Aqui estão as regras do jogo, com a taxa e o contrato abertos.",
+      "A Meu Flat na Praia administra flats e apartamentos de temporada em Porto de Galinhas, Tamandaré e Praia dos Carneiros. Cuidamos de tudo o que acontece entre o anúncio e o repasse: reservas, preço, atendimento, limpeza, vistoria e prestação de contas. Aqui estão as regras do jogo, com a taxa e o contrato abertos.",
     sections: [
       {
         id: "o-que-faz",
@@ -285,7 +285,7 @@ export const GUIAS: Guia[] = [
         bullets: [
           "Distância da praia: do pé na areia a cerca de 600 metros a pé, como nos condomínios que administramos em Porto de Galinhas.",
           "Entorno: proximidade de restaurantes, comércio e passeios, e o perfil da região (centro movimentado ou área mais residencial).",
-          "Destino: Porto de Galinhas e Muro Alto têm fluxo turístico intenso; Tamandaré e Praia dos Carneiros atraem hóspedes que buscam tranquilidade e estadias mais longas.",
+          "Destino: Porto de Galinhas tem fluxo turístico intenso; Tamandaré e Praia dos Carneiros atraem hóspedes que buscam tranquilidade e estadias mais longas.",
         ],
         after: [
           "Veja como é cada destino nas páginas de Porto de Galinhas e de Tamandaré e Carneiros, e os empreendimentos na lista de condomínios que administramos.",

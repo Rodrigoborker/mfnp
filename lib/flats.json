@@ -1,0 +1,2535 @@
+{
+  "importedAt": "2026-12-03T12:49:38.876Z",
+  "engine": "https://reservas.meuflatnapraia.com.br",
+  "flats": [
+    {
+      "id": 12,
+      "slug": "bela-vista-centro-de-porto-com-piscina-privativa-12",
+      "title": "Bela Vista Centro de Porto com Piscina Privativa",
+      "building": null,
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.5,
+        "lng": -35.009
+      },
+      "roomClass": "apartment",
+      "capacity": 4,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 3,
+      "rooms": [
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama queen"
+          ]
+        }
+      ],
+      "summary": "Flat totalmente equipado e decorado com piscina privativa em condomínio com serviços",
+      "space": "",
+      "neighborhood": "",
+      "houseRules": "",
+      "checkIn": "14:00h",
+      "checkOut": "11:00h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Ferra de Passar",
+        " Piscina",
+        "Cabides",
+        "Cozinha",
+        "Água quente",
+        "Essenciais. Toalhas, lençóis, sabonete e papel higiênico.",
+        "Secador de Cabelo",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Básicos de cozinha",
+        "Assentos ao ar livre",
+        "Internet Wi-fi"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Beijupirá",
+          "type": "Seafood Restaurant",
+          "distance": "0.9 km"
+        },
+        {
+          "name": "Farmácia Pague Menos",
+          "type": "Pharmacy",
+          "distance": "0.6 km"
+        },
+        {
+          "name": "De Boa Pizzas Artesanais",
+          "type": "Pizza Restaurant",
+          "distance": "0.97 km"
+        },
+        {
+          "name": "BEER ROCK PUB - Música ao vivo todo dia. Almoço, jantar, pizzas, burgers e chopp artesanal em Porto.",
+          "type": "Restaurant",
+          "distance": "0.93 km"
+        },
+        {
+          "name": "Recanto do Lobo",
+          "type": "Inn",
+          "distance": "0.82 km"
+        },
+        {
+          "name": "Padaria Porto Pão",
+          "type": "Bakery",
+          "distance": "0.55 km"
+        },
+        {
+          "name": "Mardioca",
+          "type": "Restaurant",
+          "distance": "0.9 km"
+        },
+        {
+          "name": "Panificadora Rainha de Porto de galinhas",
+          "type": "Bakery",
+          "distance": "0.63 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/12/01.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/02.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/03.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/04.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/05.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/06.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/07.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/08.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/09.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/10.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/11.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/12.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/13.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/14.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/15.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/12/16.webp",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "order": 1
+    },
+    {
+      "id": 3,
+      "slug": "centro-da-vila-c-piscina-e-quarto-privativos-3",
+      "title": "Centro da Vila c/piscina e quarto privativos",
+      "building": "Paulo Brito",
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.507,
+        "lng": -35.003
+      },
+      "roomClass": "apartment",
+      "capacity": 4,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        }
+      ],
+      "summary": "No Centro de Porto de Galinhas – A apenas 200m da famosa Rua das Sombrinhas.\n\nApto de 1 quarto, com piscina privativa, totalmente equipado e decorado com bom gosto, localizado no coração de Porto de Galinhas. 50m do melhor trecho da praia.\n\nEspaço aconchegante, perfeito para casais, famílias ou grupos de amigos que buscam conforto, praticidade e uma localização privilegiada. Fique pertinho da praia, com acesso fácil a lojas, restaurantes e às principais atrações do centro de Porto de Galinhas.",
+      "space": "✨ Ao se hospedar no Paulo Brito, conforto e praticidade vêm em primeiro lugar. Confira o que te espera:\n\n🏊‍♂️ Piscina na Cobertura – Refresque-se e aproveite a vista em um espaço perfeito para relaxar.\n🌿 Terraço & Jardim – Áreas externas ideais para descansar e curtir a paisagem local.\n🌊 Piscina Privativa – Recarregue as energias com total privacidade em sua própria piscina.\n🛗 Acesso por Elevador – Mais comodidade para chegar facilmente a todos os andares.\n📶 Wi-Fi Gratuito – Fique sempre conectado com internet disponível em todo o espaço.\n🛡️ Segurança 24h – Tenha tranquilidade com monitoramento e proteção o tempo todo.\n🚗 Estacionamento Rotativo Gratuito – Vagas compartilhadas disponíveis no local sem custo adicional.",
+      "neighborhood": "",
+      "houseRules": "Informações Importantes sobre a Estadia.\n\n* NÃO SOMOS UM HOTEL OU POUSADA*\n\n**O APARTAMENTO É EXCLUSIVO PARA NÃO FUMANTES**\n\n***FORNECEMOS ENXOVAL COMPLETO SEM REPOSIÇÃO DURANTE A ESTADIA***\n\nEste apartamento é exclusivo para NÃO FUMANTES em caso de detecção de odor, vestígios ou denúncia.\n\nO descumprimento desta regra acarretará em multa imediata de R$500,00 para cobrir custos de desinfecção e limpeza.\n\nPreservar a qualidade do ambiente é um compromisso com todos os hóspede.\n\nInformamos que nossa unidade não é um hotel. Por isso, não fornecemos itens de higiene pessoal, como sabonete, shampoo, condicionador, escova ou pasta de dente.\n\nTambém não estão inclusos alimentos, bebidas ou insumos para cozinhar (como sal, óleo, açúcar, café etc.)\n\nEstá incluso na reserva toda a roupa de cama e banho para a quantidade de hóspedes informado na reserva, não havendo reposição.\n\nRecomendamos que os hóspedes tragam os itens de uso pessoal e os mantimentos que desejarem utilizar durante a estadia, o apartamento tem todo os itens necessário para uma hospedagem tranquila e confortável.\n\n- Por questões de segurança, só os hóspedes podem acessar ao condomínio. Não será permitida a entrada de convidados;",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Ferra de Passar",
+        " Piscina",
+        "Fogão",
+        "Liquidificador",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Torradeira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Assadeira",
+        "Acesso à praia",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Assentos ao ar livre",
+        "Essenciais de praia",
+        "Pátio ou varanda",
+        "Entrada privada",
+        "Internet Wi-fi",
+        "Armazenamento de roupas",
+        "Varal para roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Espaço de trabalho amigável Laptop",
+        "Almofadas e cobertores extras"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Beijupirá",
+          "type": "Seafood Restaurant",
+          "distance": "0.11 km"
+        },
+        {
+          "name": "Barcaxeira",
+          "type": "Restaurant",
+          "distance": "0.22 km"
+        },
+        {
+          "name": "Restaurante Peixe na Telha",
+          "type": "Seafood Restaurant",
+          "distance": "0.26 km"
+        },
+        {
+          "name": "Caldinho do Nenen - Porto de Galinhas",
+          "type": "Seafood Restaurant",
+          "distance": "0.25 km"
+        },
+        {
+          "name": "COTI Restaurante",
+          "type": "Restaurant",
+          "distance": "0.02 km"
+        },
+        {
+          "name": "Varanda's Restaurante",
+          "type": "Restaurant",
+          "distance": "0.22 km"
+        },
+        {
+          "name": "Restaurante Farofa Fina",
+          "type": "Restaurant",
+          "distance": "0.17 km"
+        },
+        {
+          "name": "De Boa Pizzas Artesanais",
+          "type": "Pizza Restaurant",
+          "distance": "0.09 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/3/01.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/02.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/03.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/04.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/05.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/06.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/07.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/08.webp",
+          "width": 1200,
+          "height": 822
+        },
+        {
+          "src": "/photos/flats/3/09.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/10.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/11.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/12.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/13.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/14.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/15.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/3/16.webp",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "order": 2
+    },
+    {
+      "id": 6,
+      "slug": "studio-a-30m-do-mar-c-piscina-e-restaurante-6",
+      "title": "Studio a 30m do Mar c/ piscina e restaurante",
+      "building": "Ora Beach",
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.493,
+        "lng": -35.003
+      },
+      "roomClass": "apartment",
+      "capacity": 3,
+      "bedrooms": 1,
+      "bathrooms": 4,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama queen"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        },
+        {
+          "room": "Varanda",
+          "beds": []
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        }
+      ],
+      "summary": "Studio novíssimo a 30 metros do mar, em Porto de Galinhas.\n\nLocalizado na área residencial, a apenas 1,2 km do centro  perto o bastante da agitação, longe o suficiente para o sossego.\n\nO condomínio conta com restaurante, garagem e estrutura completa de lazer, incluindo piscina no rooftop com vista para o mar. \n\nUm espaço pensado para conforto e tranquilidade, com acabamento moderno e estrutura de qualidade tanto no studio quanto no empreendimento.",
+      "space": "Se você busca conforto, praticidade e uma vista incrível, nosso flat no Ora Beach Residence é o destino perfeito para sua estadia em Porto de Galinhas. \n\nAcomoda até 3 pessoas com conforto, ideal para famílias, amigos ou casais que desejam relaxar e aproveitar tudo que o litoral pernambucano tem a oferecer.\n\n Destaques do flat:\n- Piscina no rooftop com vista panorâmica para o mar\n -  Restaurante do condomínio, com atendimento na piscina e na praia em frente ao flat\n -  Ambiente moderno e aconchegante, com cozinha completa\n -  Wi-Fi e Smart TV com mais de 80 canais a cabo\n -  Localização privilegiada, a poucos passos da praia e a 1,2 km do centro da Vila\n -  Acesso digital, sem necessidade de chaves ou cartão\n\nAproveite as águas cristalinas e as piscinas naturais de Porto de Galinhas, com toda a estrutura do destino a poucos passos.\n\n  Garanta sua reserva e viva dias inesquecíveis à beira-mar.",
+      "neighborhood": "",
+      "houseRules": "Informações importantes sobre a estadia:\n\nNossa unidade não é um hotel. Por isso, não fornecemos itens de higiene pessoal (sabonete, shampoo, condicionador, escova ou pasta de dente) nem alimentos, bebidas ou insumos de cozinha (sal, óleo, açúcar, café etc.).\n\nEstá incluída na reserva toda a roupa de cama e banho para a quantidade de hóspedes informada, sem reposição durante a estadia.\n\nRecomendamos que os hóspedes tragam os itens de uso pessoal e os mantimentos que desejarem utilizar  o apartamento conta com toda a estrutura necessária para uma hospedagem tranquila e confortável.\n\nApartamento exclusivo para não fumantes. Consulte as Regras da Casa para detalhes sobre política de fumantes, documentação exigida e demais condições da estadia.\n\nCaso nossa solicitação de não fumar seja desconsiderada, aplicaremos uma taxa no valor de 700 reais para cobrir custos com desinfecção e limpeza, além do tempo do apartamento fechado para realização do serviço.",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Academia",
+        "Ferra de Passar",
+        " Piscina",
+        "Fogão",
+        "Liquidificador",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Torradeira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Lava-louças",
+        "Secador de Cabelo",
+        "Mini geladeira",
+        "Assadeira",
+        "Acesso à praia",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Básicos de cozinha",
+        "Essenciais de praia",
+        "Pátio ou varanda",
+        "Entrada privada",
+        "Extintor de incêndio",
+        "Internet Wi-fi",
+        "Equipamento de exercício",
+        "Armazenamento de roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Espaço de trabalho amigável Laptop"
+      ],
+      "nearby": [
+        {
+          "name": "Recanto do Lobo",
+          "type": "Inn",
+          "distance": "0.2 km"
+        },
+        {
+          "name": "Restaurante Batatô Bistrô em Porto de Galinhas",
+          "type": "Restaurant",
+          "distance": "0.89 km"
+        },
+        {
+          "name": "Rua dos Guardas-chuvas",
+          "type": "Pizza Restaurant",
+          "distance": "0.66 km"
+        },
+        {
+          "name": "Restaurante Viximaria",
+          "type": "Restaurant",
+          "distance": "0.96 km"
+        },
+        {
+          "name": "Restaurante da Piscina Natural",
+          "type": "Restaurant",
+          "distance": "0.84 km"
+        },
+        {
+          "name": "Restaurante Maria Bonita",
+          "type": "Restaurant",
+          "distance": "0.89 km"
+        },
+        {
+          "name": "Porto Las Galinhas",
+          "type": "Restaurant",
+          "distance": "0.98 km"
+        },
+        {
+          "name": "WBeach Gastrobar",
+          "type": "Restaurant",
+          "distance": "0.78 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/6/01.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/02.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/03.webp",
+          "width": 1200,
+          "height": 633
+        },
+        {
+          "src": "/photos/flats/6/04.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/05.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/06.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/6/07.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/08.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/6/09.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/6/10.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/11.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/12.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/13.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/14.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/6/15.webp",
+          "width": 800,
+          "height": 751
+        },
+        {
+          "src": "/photos/flats/6/16.webp",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "order": 3
+    },
+    {
+      "id": 2,
+      "slug": "flat-1-quarto-no-centro-a-50m-piscinas-naturais-2",
+      "title": "Flat 1 Quarto no centro a 50m piscinas naturais",
+      "building": "Portokai",
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.504,
+        "lng": -35.002
+      },
+      "roomClass": "apartment",
+      "capacity": 4,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Varanda",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        }
+      ],
+      "summary": "Charme e Conforto a Apenas 50m da Praia .\n\nAconchegante apartamento de um quarto no coração do centro de Porto de Galinhas, a apenas 50 metros do melhor trecho de praia da região.\n\nPossui um quarto privativo com cama de casal, além de um sofá-cama de casal na sala de estar.\n\nUm espaço confortável, perfeito para casais, famílias ou grupos de amigos que buscam praticidade e uma excelente localização perto da praia, com fácil acesso ao comércio, restaurantes e principais atrações do centro de Porto de Galinhas.",
+      "space": "Se você busca conforto, comodidade e uma vista incrível, o nosso flat no Maré Alta Beach Hall é o lugar perfeito para a sua estadia em Tamandaré! 🏖️\n\n🏠 Acomoda até 3 hóspedes com conforto — ideal para famílias, amigos ou casais que querem relaxar e aproveitar toda a beleza que o litoral de Pernambuco tem a oferecer.\n\n💎 Destaques do Flat:\n\n✔️ Ambiente moderno e aconchegante\n✔️ Cozinha totalmente equipada para suas refeições\n✔️ Wi-Fi e Smart TV para o seu entretenimento\n✔️ Piscina na cobertura com vista panorâmica da cidade — perfeita para momentos de lazer\n✔️ Localização privilegiada a poucos passos da praia e do centrinho — faça tudo a pé\n✔️ Acesso por reconhecimento facial — sem necessidade de chaves ou cartões\n\n🌅 Aproveite a beleza natural de Porto de Galinhas com suas águas cristalinas, piscinas naturais e todo o charme do centro da vila.\n\n📅 Reserve agora e viva dias inesquecíveis no paraíso! 💙✨",
+      "neighborhood": "Segurança garantida, ficamos ao lado da delegacia de Porto de Galinhas. A apenas 50m do mar, em frente às piscinas naturais do centro. Faça sua reserva e surpreenda-se. O centro da cidade é rico em atrações. Bares, restaurantes, lojas de artesanato, farmácias, supermercado e todas as facilidades para receber os visitantes.",
+      "houseRules": "Important Information About Your Stay\nNON-SMOKING APARTMENT – STRICTLY ENFORCED\n\nThis apartment is strictly NON-SMOKING. If any smell, traces, or complaints related to smoking are detected, a R$500.00 fine will be charged immediately to cover cleaning and deodorizing costs.\n\nPreserving the quality of the space is a commitment we make to all guests.\n\nPlease note: this unit is not a hotel. Therefore, we do not provide personal hygiene items, such as soap, shampoo, conditioner, toothbrush, or toothpaste. Food, beverages, and cooking supplies (salt, oil, sugar, coffee, etc.) are also not included.\n\nWe do provide bed and bath linens according to the number of guests in the reservation, but there will be no replacements during your stay.\n\nWe recommend that guests bring their own personal items and any groceries or supplies they may need. The apartment is fully equipped to ensure a comfortable and peaceful stay.\n\nFor security reasons, only registered guests are allowed access to the building. Visitors are not permitted.\n\nAll guests must send a photo of their official ID (RG or driver’s license) to the host before arrival. Without this, access to the condo will not be granted.\n\nWe do not accept reservations made under someone else’s name. The reservation must be under the name of the main guest who will be staying in the apartment.",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Academia",
+        "Ferra de Passar",
+        " Piscina",
+        "Fogão",
+        "Liquidificador",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Acesso à praia",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Assentos ao ar livre",
+        "Essenciais de praia",
+        "Pátio ou varanda",
+        "Entrada privada",
+        "Extintor de incêndio",
+        "Internet Wi-fi",
+        "Armazenamento de roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Limpeza antes do checkout",
+        "Espaço de trabalho amigável Laptop"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Beijupirá",
+          "type": "Seafood Restaurant",
+          "distance": "0.21 km"
+        },
+        {
+          "name": "Barcaxeira",
+          "type": "Restaurant",
+          "distance": "0.24 km"
+        },
+        {
+          "name": "Restaurante Peixe na Telha",
+          "type": "Seafood Restaurant",
+          "distance": "0.34 km"
+        },
+        {
+          "name": "Caldinho do Nenen - Porto de Galinhas",
+          "type": "Seafood Restaurant",
+          "distance": "0.29 km"
+        },
+        {
+          "name": "COTI Restaurante",
+          "type": "Restaurant",
+          "distance": "0.26 km"
+        },
+        {
+          "name": "Varanda's Restaurante",
+          "type": "Restaurant",
+          "distance": "0.27 km"
+        },
+        {
+          "name": "Restaurante Farofa Fina",
+          "type": "Restaurant",
+          "distance": "0.26 km"
+        },
+        {
+          "name": "De Boa Pizzas Artesanais",
+          "type": "Pizza Restaurant",
+          "distance": "0.33 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/2/01.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/2/02.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/2/03.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/2/04.webp",
+          "width": 1044,
+          "height": 1507
+        },
+        {
+          "src": "/photos/flats/2/05.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/2/06.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/2/07.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/2/08.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/2/09.webp",
+          "width": 1200,
+          "height": 844
+        },
+        {
+          "src": "/photos/flats/2/10.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/2/11.webp",
+          "width": 1200,
+          "height": 844
+        },
+        {
+          "src": "/photos/flats/2/12.webp",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "src": "/photos/flats/2/13.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/2/14.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/2/15.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/2/16.webp",
+          "width": 1024,
+          "height": 1536
+        }
+      ],
+      "order": 4
+    },
+    {
+      "id": 1,
+      "slug": "apto-1-dormitorio-com-varanda-a-50m-do-mar-centro-1",
+      "title": "Apto 1 dormitório com varanda a 50m do mar, centro",
+      "building": null,
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "Pernambuco",
+      "shortLocation": "Centro de Porto de Galinhas",
+      "geo": {
+        "lat": -8.504,
+        "lng": -35.002
+      },
+      "roomClass": "apartment",
+      "capacity": 4,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        }
+      ],
+      "summary": "Bem-vindo ao seu refúgio no centro de Porto de Galinhas! Apartamento equipado e decorado. Sala com sofá-cama, quarto privativo e aconchegante cama extremamente confortável, cozinha com todos os utensílios, varanda com área gourmet.\n\nLocalização privilegiada no centro da vila perto dos restaurantes, lojas, supermercados, farmácias e toda estrutura. Faça sua reserva e desfrute das águas cristalinas do mar no centro de Porto de Galinhas. Viva momentos inesquecíveis.",
+      "space": "",
+      "neighborhood": "Estamos localizados no centro da vila de Porto de Galinhas. A apenas 50m do mar e a alguns passos da famosa Rua das Sombrinhas.\nA propriedade tem ao seu redor toda a estrutura de farmácias, supermercados, padarias, restaurantes e lojinhas de artesanato.",
+      "houseRules": "Apartamento exclusivo para não fumantes.\nNão temos serviços de hotel (limpeza durante a hospedagem ou itens de higiene pessoal).\nFornecemos enxoval completo para a quantidade de pessoas da reserva, sem reposição.\nSolicitamos antecipadamente documentos oficiais com foto para cadastro no condomínio.\nNão aceitamos reservas em nome de terceiros.\nApenas maiores de 18 anos podem ser titulares da reserva.",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Academia",
+        "Ferra de Passar",
+        " Piscina",
+        "Fogão",
+        "Liquidificador",
+        "Freezer",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Torradeira",
+        "Churrasqueira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Essenciais. Toalhas, lençóis, sabonete e papel higiênico.",
+        "Secador de Cabelo",
+        "Assadeira",
+        "Acesso à praia",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Essenciais de praia",
+        "Extintor de incêndio",
+        "Lavanderia próxima",
+        "Internet Wi-fi",
+        "Jardim ou quintal",
+        "Armazenamento de roupas",
+        "Varal para roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Espaço de trabalho amigável Laptop"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Beijupirá",
+          "type": "Seafood Restaurant",
+          "distance": "0.2 km"
+        },
+        {
+          "name": "Barcaxeira",
+          "type": "Restaurant",
+          "distance": "0.25 km"
+        },
+        {
+          "name": "Restaurante Peixe na Telha",
+          "type": "Seafood Restaurant",
+          "distance": "0.35 km"
+        },
+        {
+          "name": "Caldinho do Nenen - Porto de Galinhas",
+          "type": "Seafood Restaurant",
+          "distance": "0.29 km"
+        },
+        {
+          "name": "COTI Restaurante",
+          "type": "Restaurant",
+          "distance": "0.26 km"
+        },
+        {
+          "name": "Varanda's Restaurante",
+          "type": "Restaurant",
+          "distance": "0.28 km"
+        },
+        {
+          "name": "Restaurante Farofa Fina",
+          "type": "Restaurant",
+          "distance": "0.26 km"
+        },
+        {
+          "name": "De Boa Pizzas Artesanais",
+          "type": "Pizza Restaurant",
+          "distance": "0.32 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/1/01.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/02.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/03.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/04.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/05.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/06.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/1/07.webp",
+          "width": 1044,
+          "height": 1507
+        },
+        {
+          "src": "/photos/flats/1/08.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/1/09.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/1/10.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/11.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/12.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/1/13.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/1/14.webp",
+          "width": 1200,
+          "height": 844
+        },
+        {
+          "src": "/photos/flats/1/15.webp",
+          "width": 1200,
+          "height": 844
+        },
+        {
+          "src": "/photos/flats/1/16.webp",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "order": 5
+    },
+    {
+      "id": 11,
+      "slug": "studio-superluxo-a-50m-da-praia-centro-de-porto-11",
+      "title": "Studio Superluxo a 50m da Praia Centro de Porto",
+      "building": null,
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.502,
+        "lng": -35.004
+      },
+      "roomClass": "apartment",
+      "capacity": 6,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        }
+      ],
+      "summary": "Studio superluxo a 50 m da praia, no centro de Porto de Galinhas. Em 1 minuto você está na areia, com a Vila, restaurantes e a saída das jangadas para as piscinas naturais a poucos passos. Acomoda até 4 pessoas (cama de casal + sofá-cama), com ar-condicionado, Wi-Fi, cozinha equipada e varanda. O condomínio tem piscina, elevador e estacionamento gratuito. Ideal para casal ou família pequena que quer fazer tudo a pé.",
+      "space": "Studio integrado com cama de casal e sofá-cama (até 4 hóspedes) e 1 banheiro com água quente e secador de cabelo.\n\nCozinha: refrigerador, micro-ondas, cafeteira, liquidificador, torradeira, pratos, talheres, taças e itens básicos.\n\nConforto: ar-condicionado, cortinas blackout, TV, Wi-Fi, roupa de cama (Sem reposição) , cabides e espaço para guardar roupas.\n\nPraia: cadeiras e guarda-sol.\nLavanderia: secadora, ferro de passar e varal.",
+      "neighborhood": "O studio fica no coração de Porto de Galinhas, na área da Vila, a cerca de 50 m da praia. A poucos minutos a pé você chega às lojas, restaurantes, bares, sorveterias, supermercados e farmácias da Vila. O ponto de partida para os passeios de jangada até as piscinas naturais fica a poucos passos. A área é movimentada dia e noite e tem tudo o que você precisa para aproveitar sua estadia sem carro. Praias como Maracaípe, Pontal de Maracaípe e Muro Alto ficam a poucos quilômetros, sendo facilmente alcançadas de bugue, táxi ou carro.",
+      "houseRules": "Não é permitido fumar nem levar animais de estimação. Capacidade máxima de 4 hóspedes. Aceitamos estadias de longa duração (28 noites ou mais). \n\nPor regra do condomínio, solicitamos o envio da foto de um documento original com foto de todos os hóspedes que irão se hospedar.\n\nPor estar no centro de Porto de Galinhas, há mercados, farmácias e restaurantes a poucos minutos a pé, sem necessidade de carro durante a estadia.",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Ferra de Passar",
+        " Piscina",
+        "Fogão",
+        "Liquidificador",
+        "Cabides",
+        "Torradeira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Carregador EV",
+        "Secador de Cabelo",
+        "Acesso à praia",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Assentos ao ar livre",
+        "Essenciais de praia",
+        "Pátio ou varanda",
+        "Entrada privada",
+        "Internet Wi-fi",
+        "Jardim ou quintal",
+        "Armazenamento de roupas",
+        "Varal para roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Limpeza antes do checkout"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Beijupirá",
+          "type": "Seafood Restaurant",
+          "distance": "0.42 km"
+        },
+        {
+          "name": "Barcaxeira",
+          "type": "Restaurant",
+          "distance": "0.53 km"
+        },
+        {
+          "name": "Restaurante Peixe na Telha",
+          "type": "Seafood Restaurant",
+          "distance": "0.63 km"
+        },
+        {
+          "name": "Caldinho do Nenen - Porto de Galinhas",
+          "type": "Seafood Restaurant",
+          "distance": "0.57 km"
+        },
+        {
+          "name": "COTI Restaurante",
+          "type": "Restaurant",
+          "distance": "0.52 km"
+        },
+        {
+          "name": "Varanda's Restaurante",
+          "type": "Restaurant",
+          "distance": "0.56 km"
+        },
+        {
+          "name": "Restaurante Farofa Fina",
+          "type": "Restaurant",
+          "distance": "0.54 km"
+        },
+        {
+          "name": "De Boa Pizzas Artesanais",
+          "type": "Pizza Restaurant",
+          "distance": "0.54 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/11/01.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/02.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/03.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/04.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/05.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/06.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/07.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/08.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/09.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/10.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/11.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/12.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/13.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/14.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/15.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/11/16.webp",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "order": 6
+    },
+    {
+      "id": 9,
+      "slug": "apt-1-quarto-no-centro-da-vila-perto-do-mar-9",
+      "title": "Apt 1 quarto no centro da Vila Perto do Mar",
+      "building": "Beach Porto",
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.502,
+        "lng": -35.006
+      },
+      "roomClass": "apartment",
+      "capacity": 4,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        }
+      ],
+      "summary": "Desfrute de um apartamento moderno e confortável com decoração de praia, ideal para relaxar ou trabalhar. Localização estratégica com fácil acesso a atrações. Oferece cozinha equipada, Wi-Fi rápido e acesso a piscina, churrasqueira e garagem. Perfeito para quem busca privacidade e conveniência. A capacidade de hóspedes não foi especificada na descrição original.",
+      "space": "Desfrute de um espaço moderno, confortável e cuidadosamente preparado para receber você. Cada detalhe foi pensado para oferecer bem-estar, praticidade e uma experiência acolhedora do início ao fim.\n\nAmbiente funcional e elegante, ideal para relaxar ou trabalhar. Camas confortáveis garantem noites tranquilas, enquanto a cozinha equipada traz mais autonomia durante a estadia. O Wi-Fi é rápido e estável para todas as suas necessidades.\n\nLocalização estratégica, com fácil acesso aos principais pontos da região.\n\nCheck-in simples, limpeza impecável e atendimento atencioso completam a experiência.\n\nPerfeito para quem busca conforto, praticidade e uma excelente hospedagem.",
+      "neighborhood": "",
+      "houseRules": "Informações Importantes sobre a Estadia.\n\n* NÃO SOMOS UM HOTEL OU POUSADA*\n\n**O APARTAMENTO É EXCLUSIVO PARA NÃO FUMANTES**\n\n***FORNECEMOS ENXOVAL COMPLETO SEM REPOSIÇÃO DURANTE A ESTADIA***\n\nEste apartamento é exclusivo para NÃO FUMANTES em caso de detecção de odor, vestígios ou denúncia.\n\nO descumprimento desta regra acarretará em multa imediata de R$500,00 para cobrir custos de desinfecção e limpeza.\n\nPreservar a qualidade do ambiente é um compromisso com todos os hóspede.\n\nInformamos que nossa unidade não é um hotel. Por isso, não fornecemos itens de higiene pessoal, como sabonete, shampoo, condicionador, escova ou pasta de dente.\n\nTambém não estão inclusos alimentos, bebidas ou insumos para cozinhar (como sal, óleo, açúcar, café etc.)\n\nEstá incluso na reserva toda a roupa de cama e banho para a quantidade de hóspedes informado na reserva, não havendo reposição.\n\nRecomendamos que os hóspedes tragam os itens de uso pessoal e os mantimentos que desejarem utilizar durante a estadia, o apartamento tem todo os itens necessário para uma hospedagem tranquila e confortável.\n\n- Por questões de segurança, só os hóspedes podem acessar ao condomínio. Não será permitida a entrada de convidados;",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Ferra de Passar",
+        " Piscina",
+        "Secadora",
+        "Fogão",
+        "Máquina de lavar",
+        "Liquidificador",
+        "Freezer",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Torradeira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Assadeira",
+        "Cafeteira",
+        "Mesa de jantar",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Assentos ao ar livre",
+        "Chaleira de água quente",
+        "Entrada privada",
+        "Lavanderia próxima",
+        "Internet Wi-fi",
+        "Armazenamento de roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Almofadas e cobertores extras"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Beijupirá",
+          "type": "Seafood Restaurant",
+          "distance": "0.51 km"
+        },
+        {
+          "name": "Barcaxeira",
+          "type": "Restaurant",
+          "distance": "0.69 km"
+        },
+        {
+          "name": "Restaurante Peixe na Telha",
+          "type": "Seafood Restaurant",
+          "distance": "0.79 km"
+        },
+        {
+          "name": "Caldinho do Nenen - Porto de Galinhas",
+          "type": "Seafood Restaurant",
+          "distance": "0.74 km"
+        },
+        {
+          "name": "COTI Restaurante",
+          "type": "Restaurant",
+          "distance": "0.62 km"
+        },
+        {
+          "name": "Varanda's Restaurante",
+          "type": "Restaurant",
+          "distance": "0.72 km"
+        },
+        {
+          "name": "Restaurante Farofa Fina",
+          "type": "Restaurant",
+          "distance": "0.69 km"
+        },
+        {
+          "name": "De Boa Pizzas Artesanais",
+          "type": "Pizza Restaurant",
+          "distance": "0.59 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/9/01.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/9/02.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/9/03.webp",
+          "width": 1200,
+          "height": 844
+        },
+        {
+          "src": "/photos/flats/9/04.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/9/05.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/06.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/07.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/08.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/09.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/10.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/11.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/9/12.webp",
+          "width": 1200,
+          "height": 2133
+        },
+        {
+          "src": "/photos/flats/9/13.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/14.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/15.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/9/16.webp",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "order": 7
+    },
+    {
+      "id": 5,
+      "slug": "flat-com-varanda-frente-mar-e-quarto-privativo-5",
+      "title": "Flat com varanda frente mar e quarto privativo",
+      "building": "Ocean Blue",
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "State of Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.485,
+        "lng": -35.001
+      },
+      "roomClass": "apartment",
+      "capacity": 4,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Varanda",
+          "beds": []
+        }
+      ],
+      "summary": "Com vista livre, frontal do mar em Porto de Galinhas. Confortável apartamento de 1 quarto a apenas 30m do Armação Resort.\n\nPossui Quarto privativo com cama de casal, além de um sofá-cama de casal na sala. \n\nO espaço confortável, perfeito para casais, famílias ou grupos de amigos que buscam praticidade e boa localização próxima à praia, com fácil acesso a comércios, restaurantes e as melhores atrações de Porto de Galinhas.",
+      "space": "Se você busca conforto, praticidade e uma vista inigualável,  nosso flat no Ocean Blue é o destino perfeito para sua estadia em Porto de Galinhas. 🏖️\n\n🏠 Acomoda até 4 pessoas com muito conforto, ideal para famílias, amigos ou casais que desejam relaxar e aproveitar tudo que o litoral pernambucano tem a oferecer.\n\n💎 Destaques do Flat:\n\n✔️ Ambiente moderno e aconchegante\n✔️ Cozinha completa para suas refeições\n✔️ Wi-Fi e Smart TV para seu entretenimento\n✔️  Piscina no rooftop com vista panorâmica da cidade para momentos de lazer.\n✔️ Localização privilegiada, a poucos passos da praia, ao lado do centro de convenções do Armação Resort.\n✔️ Varanda com vista livre, frontal e desimpedida do mar em Porto de Galinhas durma ao som das ondas.\n\n🌅 Desfrute das belezas naturais de Porto de Galinhas com suas águas cristalinas, piscinas naturais e toda a estrutura da melhor Praia do Nordeste.\n\n📅 Garanta já sua reserva e viva dias inesquecíveis no paraíso! 💙✨",
+      "neighborhood": "",
+      "houseRules": "Informações Importantes sobre a Estadia.\n\n**APARTAMENTO EXCLUSIVO PARA NÃO FUMANTES**\n\nEste apartamento é exclusivo para NÃO FUMANTES em caso de detecção de odor, vestígios ou denúncia.\n\nO descumprimento desta regra acarretará em multa imediata de R$500,00 para cobrir custos de desinfecção.\n\nPreservar a qualidade do ambiente é um compromisso com todos os hóspede.\n\nInformações Importantes sobre a Estadia.\n\n* NÃO SOMOS UM HOTEL OU POUSADA*\n\n**O APARTAMENTO É EXCLUSIVO PARA NÃO FUMANTES**\n\n***FORNECEMOS ENXOVAL COMPLETO SEM REPOSIÇÃO DURANTE A ESTADIA***\n\nEste apartamento é exclusivo para NÃO FUMANTES em caso de detecção de odor, vestígios ou denúncia.\n\nO descumprimento desta regra acarretará em multa imediata de R$500,00 para cobrir custos de desinfecção e limpeza.\n\nPreservar a qualidade do ambiente é um compromisso com todos os hóspede.\n\nInformamos que nossa unidade não é um hotel. Por isso, não fornecemos itens de higiene pessoal, como sabonete, shampoo, condicionador, escova ou pasta de dente.\n\nTambém não estão inclusos alimentos, bebidas ou insumos para cozinhar (como sal, óleo, açúcar, café etc.)\n\nEstá incluso na reserva toda a roupa de cama e banho para a quantidade de hóspedes informado na reserva, não havendo reposição.\n\nRecomendamos que os hóspedes tragam os itens de uso pessoal e os mantimentos que desejarem utilizar durante a estadia, o apartamento tem todo os itens necessário para uma hospedagem tranquila e confortável.\n\n- Por questões de segurança, só os hóspedes podem acessar ao condomínio. Não será permitida a entrada de convidados;",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Ferra de Passar",
+        " Piscina",
+        "Sauna",
+        "Fogão",
+        "Liquidificador",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Torradeira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Mini geladeira",
+        "Assadeira",
+        "Acesso à praia",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Detector de fumaça",
+        "Assentos ao ar livre",
+        "Essenciais de praia",
+        "Entrada privada",
+        "Extintor de incêndio",
+        "Internet Wi-fi",
+        "Armazenamento de roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Detector de monóxido de carbono",
+        "Limpeza antes do checkout",
+        "Estacionamento pago no local",
+        "Espaço de trabalho amigável Laptop",
+        "Almofadas e cobertores extras"
+      ],
+      "nearby": [
+        {
+          "name": "Conveniência Parada Certa",
+          "type": "Market",
+          "distance": "0.24 km"
+        },
+        {
+          "name": "Brayner's Burguer & Steak - Porto de Galinhas",
+          "type": "Restaurant",
+          "distance": "0.17 km"
+        },
+        {
+          "name": "Restaurante da Piscina Natural",
+          "type": "Restaurant",
+          "distance": "0.07 km"
+        },
+        {
+          "name": "Porto Las Galinhas",
+          "type": "Restaurant",
+          "distance": "0.12 km"
+        },
+        {
+          "name": "Restaurante Maria Bonita",
+          "type": "Restaurant",
+          "distance": "0.04 km"
+        },
+        {
+          "name": "Restaurante Baoba",
+          "type": "Restaurant",
+          "distance": "0.13 km"
+        },
+        {
+          "name": "Muganga",
+          "type": "Seafood Restaurant",
+          "distance": "0.12 km"
+        },
+        {
+          "name": "Quiosque Céu Azul",
+          "type": "Bar",
+          "distance": "0.12 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/5/01.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "/photos/flats/5/02.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/03.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/04.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/05.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/06.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/07.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/08.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/09.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/10.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/11.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/12.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/13.webp",
+          "width": 1200,
+          "height": 1803
+        },
+        {
+          "src": "/photos/flats/5/14.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/5/15.webp",
+          "width": 1200,
+          "height": 1803
+        },
+        {
+          "src": "/photos/flats/5/16.webp",
+          "width": 1200,
+          "height": 799
+        }
+      ],
+      "order": 8
+    },
+    {
+      "id": 7,
+      "slug": "duplex-no-centro-c-piscina-academia-e-restaurante-7",
+      "title": "Duplex no centro c/ piscina academia e restaurante",
+      "building": "Harbor",
+      "destination": "Porto de Galinhas",
+      "city": "Ipojuca",
+      "state": "State of Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.505,
+        "lng": -35.006
+      },
+      "roomClass": "apartment",
+      "capacity": 3,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        }
+      ],
+      "summary": "Não recomendamos a locação por pessoas com mobilidade reduzida, idosos ou pessoas com dificuldade de locomoção. O Acesso a suíte na parte de cima e por escada. \n\nNo centro de Porto de Galinhas infraestrutura completa e localização privilegiada.  Restaurante com café da manhã não incluso na diária.\n\nDuplex compacto e funcional (layout tipo mezanino) pensado para oferecer privacidade e conforto a casais e pequenos grupos, mantendo você a poucos minutos a pé das principais atrações da vila.",
+      "space": "Duplex moderno no centro de Porto de Galinhas. Dois pavimentos separados (sala/cozinha embaixo e quarto suíte no mezanino). Ar-condicionado em ambos os andares. TV nos dois ambientes. Cozinha compacta equipada (cooktop, micro-ondas, utensílios). Cama de casal no mezanino + sofá-cama na sala. Wi-Fi. Banheiro privativo com ducha quente.\n\nEmpreendimento com piscina e áreas comuns. Localização privilegiada, a poucos minutos da praia e da vila. Ideal para casais ou pequenos grupos. Check-in 14h / Check-out 11h. Não é permitido fumar.",
+      "neighborhood": "",
+      "houseRules": "",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Ferra de Passar",
+        " Piscina",
+        "Secadora",
+        "Fogão",
+        "Máquina de lavar",
+        "Liquidificador",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Torradeira",
+        "Café da Manhã",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Mini geladeira",
+        "Assadeira",
+        "Cafeteira",
+        "Estacionamento gratuito no local",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Internet Wi-fi",
+        "Equipamento de exercício",
+        "Armazenamento de roupas",
+        "Varal para roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Espaço de trabalho amigável Laptop",
+        "Almofadas e cobertores extras"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Beijupirá",
+          "type": "Seafood Restaurant",
+          "distance": "0.32 km"
+        },
+        {
+          "name": "Barcaxeira",
+          "type": "Restaurant",
+          "distance": "0.57 km"
+        },
+        {
+          "name": "Restaurante Peixe na Telha",
+          "type": "Seafood Restaurant",
+          "distance": "0.65 km"
+        },
+        {
+          "name": "Caldinho do Nenen - Porto de Galinhas",
+          "type": "Seafood Restaurant",
+          "distance": "0.62 km"
+        },
+        {
+          "name": "COTI Restaurante",
+          "type": "Restaurant",
+          "distance": "0.42 km"
+        },
+        {
+          "name": "Varanda's Restaurante",
+          "type": "Restaurant",
+          "distance": "0.59 km"
+        },
+        {
+          "name": "Restaurante Farofa Fina",
+          "type": "Restaurant",
+          "distance": "0.55 km"
+        },
+        {
+          "name": "De Boa Pizzas Artesanais",
+          "type": "Pizza Restaurant",
+          "distance": "0.34 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/7/01.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/02.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/7/03.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/04.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/05.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/7/06.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/07.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/7/08.webp",
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "src": "/photos/flats/7/09.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/10.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/11.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/12.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/13.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/14.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/15.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/7/16.webp",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "order": 9
+    },
+    {
+      "id": 8,
+      "slug": "apto-2-quartos-com-piscina-privativa-em-tamandare-8",
+      "title": "Apto 2 quartos com piscina privativa em Tamandaré",
+      "building": "Terrazza",
+      "destination": "Tamandaré",
+      "city": "Tamandaré",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.73,
+        "lng": -35.091
+      },
+      "roomClass": "apartment",
+      "capacity": 6,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "beds": 4,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Quarto",
+          "beds": [
+            "2 camas de solteiro"
+          ]
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        }
+      ],
+      "summary": "2-bedroom apartment at Terrazza Beach Residence with a 6 m private pool on the terrace. Sleeps up to 6: en-suite double bedroom, bedroom with 2 single beds and a sofa bed in the living room. Full kitchen, Wi-Fi, 50-inch Smart TV and fingerprint entry. The building offers a rooftop pool with panoramic views, gym, coworking space, and 24-hour reception and security. Steps from the beach and 200 m from Vila do Padre Arlindo, the dining and leisure hub of Tamandare.",
+      "space": "Terrazza Beach Residence.\n\nApresentamos o mais completo apartamento de 2 quartos com piscina privativa de 6m.\n\nConforto e qualidade numa hospedagem premium no litoral sul de Pernambuco.\n\nO Terrazza Beach Residence está localizado a cerca de 200 metros da Vila Padre Arlindo, um dos principais pontos de convivência e lazer de Tamandaré. A área é bastante procurada por moradores e turistas, reunindo opções de gastronomia, lojas, artesanato e eventos ao ar livre, especialmente durante a alta temporada. \n\nO entorno oferece praticidade e mobilidade, com acesso fácil a restaurantes, mercados, farmácias e outros serviços essenciais. \n\nA região é ideal para quem deseja aproveitar Tamandaré com conforto, conveniência e uma atmosfera animada, sem abrir mão da tranquilidade para descansar.\n\nNosso ambiente é 100% pensado para proporcionar conforto e tranquilidade, com excepcional estrutura tanto do empreendimento quanto do apartamento.",
+      "neighborhood": "",
+      "houseRules": "Informações Importantes sobre a Estadia.\n\n* NÃO SOMOS UM HOTEL OU POUSADA*\n\n**O APARTAMENTO É EXCLUSIVO PARA NÃO FUMANTES**\n\n***FORNECEMOS ENXOVAL COMPLETO SEM REPOSIÇÃO DURANTE A ESTADIA***\n\nEste apartamento é exclusivo para NÃO FUMANTES em caso de detecção de odor, vestígios ou denúncia.\n\nO descumprimento desta regra acarretará em multa imediata de R$700,00 para cobrir custos de desinfecção e limpeza.\n\nPreservar a qualidade do ambiente é um compromisso com todos os hóspede.\n\nInformamos que nossa unidade não é um hotel. Por isso, não fornecemos itens de higiene pessoal, como sabonete, shampoo, condicionador, escova ou pasta de dente.\n\nTambém não estão inclusos alimentos, bebidas ou insumos para cozinhar (como sal, óleo, açúcar, café etc.)\n\nEstá incluso na reserva toda a roupa de cama e banho para a quantidade de hóspedes informado na reserva, não havendo reposição.\n\nRecomendamos que os hóspedes tragam os itens de uso pessoal e os mantimentos que desejarem utilizar durante a estadia, o apartamento tem todo os itens necessário para uma hospedagem tranquila e confortável.\n\n- Por questões de segurança, só os hóspedes podem acessar ao condomínio. Não será permitida a entrada de convidados;",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Academia",
+        "Ferra de Passar",
+        " Piscina",
+        "Cabides",
+        "Aquecimento",
+        "jacuzzi",
+        "Cozinha",
+        "Torradeira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Assadeira",
+        "Acesso à praia",
+        "Cafeteira",
+        "Mesa de jantar",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Essenciais de praia",
+        "Pátio ou varanda",
+        "Internet Wi-fi",
+        "Armazenamento de roupas",
+        "Varal para roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Espaço de trabalho amigável Laptop",
+        "Almofadas e cobertores extras"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Mirapraia",
+          "type": "Seafood Restaurant",
+          "distance": "0.48 km"
+        },
+        {
+          "name": "Capim Bambu Prime",
+          "type": "Fine Dining Restaurant",
+          "distance": "0.13 km"
+        },
+        {
+          "name": "Restaurante Divisa dos Carneiros",
+          "type": "Seafood Restaurant",
+          "distance": "0.82 km"
+        },
+        {
+          "name": "JPZ Praia",
+          "type": "Pizza Restaurant",
+          "distance": "0.07 km"
+        },
+        {
+          "name": "Farmácia Biofarma Hotel Marinas",
+          "type": "Pharmacy",
+          "distance": "0.73 km"
+        },
+        {
+          "name": "Quiosque Pé Da Amêndoa",
+          "type": "Store",
+          "distance": "0.9 km"
+        },
+        {
+          "name": "NE Marinas - Carneiros",
+          "type": "Marina",
+          "distance": "0.66 km"
+        },
+        {
+          "name": "Pizzaria Pizza da Tapera",
+          "type": "Pizza Restaurant",
+          "distance": "0.39 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/8/01.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/02.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/03.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/04.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/8/05.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/8/06.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/07.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/08.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/8/09.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/10.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/11.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/12.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/13.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/14.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/15.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/8/16.webp",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "order": 10
+    },
+    {
+      "id": 4,
+      "slug": "flat-completo-frente-calcadao-e-piscinas-naturais-4",
+      "title": "Flat completo frente calçadão e piscinas naturais",
+      "building": "Maré Alta",
+      "destination": "Tamandaré",
+      "city": "Tamandaré",
+      "state": "Pernambuco",
+      "shortLocation": null,
+      "geo": {
+        "lat": -8.752,
+        "lng": -35.092
+      },
+      "roomClass": "apartment",
+      "capacity": 5,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 3,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama de casal",
+            "1 cama de solteiro"
+          ]
+        },
+        {
+          "room": "Sala",
+          "beds": [
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Cozinha",
+          "beds": []
+        },
+        {
+          "room": "Varanda",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        }
+      ],
+      "summary": "Maré Alta Beach Hall um apartamento de 29m², ideal para até 4 pessoas.\n\nPossui dois ambientes sendo: Um com cama de casal, outro com cama de solteiro, além de um sofá-cama de casal na sala.\n\nO espaço é bem distribuído, confortável e perfeito para casais, famílias ou grupos de amigos que buscam praticidade e boa localização próxima à praia, com fácil acesso a comércios, restaurantes e as melhores atrações de Tamandaré.",
+      "space": "Flat Maré Alta Beach Hall – Seu Refúgio a poucos passos do mar em Tamandaré!\n\nSe você busca conforto, praticidade e uma vista incrível, nosso flat no Maré Alta Beach Hall é o destino perfeito para sua estadia em Tamandaré!\n\nAcomoda até 4 pessoas com muito conforto, ideal para famílias, amigos ou casais que desejam relaxar e aproveitar tudo que o litoral pernambucano tem a oferecer.\n\nDestaques do Flat:\n\nAmbiente moderno e aconchegante\n\nCozinha completa para suas refeições\n\nWi-Fi e Smart TV para seu entretenimento\n\n2 Piscina uma delas com jacuzzi para momentos de lazer\n\nLocalização privilegiada, a poucos passos da praia!\n\nÁrea para churrasco a beira da Piscina - (Requer reserva antecipada na recepção)\n\nDesfrute das belezas naturais de Tamandaré, com suas águas cristalinas, piscinas naturais e a proximidade com a famosa Praia dos Carneiros.\n\nGaranta já sua reserva e viva dias inesquecíveis no paraíso!",
+      "neighborhood": "",
+      "houseRules": "Acesso do hóspede\n\n​Ao se hospedar no Maré Alta Beach Hall, você terá acesso a uma variedade de comodidades e serviços projetados para proporcionar uma estadia confortável e conveniente:​\n\nNo condominio existe um serviço de café da manhã ao custo de R$ 35,00 reais por pessoa não incluso no valor da hospedagem, esse serviço deve ser contratado diretamente durante sua estadia. Também existe um mini mercado no estilo selfmarketing.\n\nPiscinas ao ar livre: Desfrute de momentos relaxantes nas piscinas disponíveis para os hóspedes, sem custo adicional.\n\nTerraço e jardim: Espaços ao ar livre ideais para relaxar e apreciar a paisagem local. ​\n\nElevador: Facilita o acesso aos diferentes andares do edifício, garantindo comodidade para todos os hóspedes. ​\n\nWi-Fi gratuito: Mantenha-se conectado durante toda a sua estadia com acesso à internet sem custos adicionais. ​\n\nSegurança 24 horas: A propriedade conta com sistema de segurança ativo durante todo o dia para sua tranquilidade. ​\n\nÁrea de churrasco: Temos 2 áreas gourmet para realizar seu churrasco a beira da piscina, o uso da churrasqueira deverá ser reservado na recepção mediante a disponibilidade.\n\nEstacionamento gratuito rotativo.\n\nOutras observações\n\nInformações Importantes sobre a Estadia.\n\n**APARTAMENTO EXCLUSIVO PARA NÃO FUMANTES**\n\nEste apartamento é exclusivo para NÃO FUMANTES em caso de detecção de odor, vestígios ou denúncia.\n\nO descumprimento desta regra acarretará em multa imediata de R$900,00 para cobrir custos de desinfecção e os dias fechados para execução do serviço.\n\nPreservar a qualidade do ambiente é um compromisso com todos os hóspede.\n\nInformamos que nossa unidade não tem serviço de  hotel. Por isso, não fornecemos itens de higiene pessoal, como sabonete, shampoo, condicionador, escova ou pasta de dente. \n\nTambém não fornecemos alimentos, bebidas ou insumos para cozinhar (como sal, óleo, açúcar, café etc.)\n\n Está incluso na reserva toda a roupa de cama e banho para a quantidade de hóspedes informado na reserva, não havendo reposição.\n\nRecomendamos que os hóspedes tragam os itens de uso pessoal e os mantimentos que desejarem utilizar durante a estadia, o apartamento tem todo os itens necessário para uma hospedagem tranquila e confortável.\n\n- Por questões de segurança, só os hóspedes podem acessar ao condomínio. Não será permitida a entrada de convidados;\n\n- É necessário o envio prévio para o anfitrião da foto dos documentos e a apresentação do documento oficial de identificação (RG ou CNH) com foto de todos os hóspedes antes de entrar no condomínio, sem esse envio não haverá liberação na recepção do condominío.\n\n- Não aceitamos reservas em nome de terceiros, ou seja, a reserva deverá estar em nome do hóspede titular que irá se hospedar.",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Ferra de Passar",
+        " Piscina",
+        "Fogão",
+        "Liquidificador",
+        "Cabides",
+        "Aquecimento",
+        "jacuzzi",
+        "Cozinha",
+        "Torradeira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Mesa de bilhar",
+        "Mini geladeira",
+        "Cafeteira",
+        "Mesa de jantar",
+        "Estacionamento gratuito no local",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Mesa de ping pong",
+        "Essenciais de praia",
+        "Pátio ou varanda",
+        "Entrada privada",
+        "Extintor de incêndio",
+        "Internet Wi-fi",
+        "Jardim ou quintal",
+        "Armazenamento de roupas",
+        "Varal para roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Estadias de longo prazo permitidas",
+        "Limpeza antes do checkout",
+        "Espaço de trabalho amigável Laptop",
+        "Almofadas e cobertores extras"
+      ],
+      "nearby": [
+        {
+          "name": "Casa da Moranga Restaurante e Delivery - Tamandaré/Praia dos Carneiros",
+          "type": "Brazilian Restaurant",
+          "distance": "0.68 km"
+        },
+        {
+          "name": "Restaurante Tapera do Sabor",
+          "type": "Restaurant",
+          "distance": "0.29 km"
+        },
+        {
+          "name": "Capim Bambu Centro",
+          "type": "Brazilian Restaurant",
+          "distance": "0.88 km"
+        },
+        {
+          "name": "Submarino Amarelo",
+          "type": "Restaurant",
+          "distance": "0.13 km"
+        },
+        {
+          "name": "Noronha Restaurante Oficial",
+          "type": "Brazilian Restaurant",
+          "distance": "0.71 km"
+        },
+        {
+          "name": "Degutti Tamandaré",
+          "type": "Restaurant",
+          "distance": "0.84 km"
+        },
+        {
+          "name": "Farmácia União",
+          "type": "Pharmacy",
+          "distance": "0.61 km"
+        },
+        {
+          "name": "Esquina Beach Pub Burger",
+          "type": "Hamburger Restaurant",
+          "distance": "0.05 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/4/01.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/02.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/03.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/04.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/05.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/06.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/07.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/08.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/09.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/10.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/11.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/12.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/13.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/14.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/15.webp",
+          "width": 1200,
+          "height": 798
+        },
+        {
+          "src": "/photos/flats/4/16.webp",
+          "width": 1200,
+          "height": 798
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": 10,
+      "slug": "studio-equipado-e-decorado-com-vista-para-o-mar-10",
+      "title": "Studio equipado e decorado com vista para o mar",
+      "building": null,
+      "destination": "Tamandaré",
+      "city": "Tamandaré",
+      "state": "Pernambuco",
+      "shortLocation": "Praia dos Carneiros",
+      "geo": {
+        "lat": -8.715,
+        "lng": -35.091
+      },
+      "roomClass": "apartment",
+      "capacity": 3,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "beds": 2,
+      "rooms": [
+        {
+          "room": "Quarto",
+          "beds": [
+            "1 cama queen",
+            "1 sofá-cama"
+          ]
+        },
+        {
+          "room": "Banheiro",
+          "beds": []
+        },
+        {
+          "room": "Piscina",
+          "beds": []
+        }
+      ],
+      "summary": "Viva uma experiência sofisticada em Carneiros neste studio moderno e cuidadosamente preparado para receber até 3 hóspedes.\n\nLocalizado no Prime Beach Carneiros, a apenas 30m do melhor trecho da praia dos Carneiros, o espaço combina conforto, funcionalidade e uma atmosfera contemporânea, ideal para casais, pequenas famílias ou quem busca dias de descanso com mais exclusividade.",
+      "space": "A propriedade está inserida em um ambiente moderno e agradável, perfeito para quem busca descanso, lazer e comodidade. É uma excelente opção tanto para casais quanto para pequenas famílias ou amigos que desejam aproveitar dias tranquilos perto da praia, com conforto, privacidade e uma experiência prática de hospedagem.",
+      "neighborhood": "A Praia dos Carneiros, localizada em Tamandaré, Pernambuco, é amplamente reconhecida como uma das praias mais bonitas e paradisíacas do Brasil. Ficando a cerca de 90 km do Aeroporto do Recife, o destino mistura o visual de um mar calmo e cristalino com imensos coqueirais e o famoso encontro do rio com o mar.",
+      "houseRules": "- Apartamento exclusivo para não fumantes.\n- Não temos serviços de hotel.\n- Fornecemos enxoval completo para a quantidade de pessoas da reserva, sem reposição.\n- Solicitamos antecipadamente documentos oficiais com fotos para cadastro no condomínio.\n- Não aceitamos reservas em nome de terceiros.\n- Apenas maiores de 18 anos podem ser titulares da reserva.",
+      "checkIn": "14h",
+      "checkOut": "11h",
+      "amenities": [
+        "Ar condicionado",
+        "Tv",
+        "Academia",
+        "Ferra de Passar",
+        " Piscina",
+        "Secadora",
+        "Sauna",
+        "Fogão",
+        "Máquina de lavar",
+        "Bicicletas",
+        "Liquidificador",
+        "Cabides",
+        "Aquecimento",
+        "Cozinha",
+        "Torradeira",
+        "Churrasqueira",
+        "Água quente",
+        "Microondas",
+        "Roupa de cama",
+        "Secador de Cabelo",
+        "Assadeira",
+        "Acesso à praia",
+        "Cafeteira",
+        "Mesa de jantar",
+        "Estacionamento gratuito no local",
+        "Geladeira",
+        "Taças de vinho",
+        "Básicos de cozinha",
+        "Entrada privada",
+        "Internet Wi-fi",
+        "Equipamento de exercício",
+        "Jardim ou quintal",
+        "Armazenamento de roupas",
+        "Varal para roupas",
+        "Pratos e talheres",
+        "Cortinas blackout",
+        "Livros e brinquedos para crianças",
+        "Limpeza antes do checkout"
+      ],
+      "nearby": [
+        {
+          "name": "Restaurante Mirapraia",
+          "type": "Seafood Restaurant",
+          "distance": "0.46 km"
+        },
+        {
+          "name": "Capim Bambu Prime",
+          "type": "Fine Dining Restaurant",
+          "distance": "0.82 km"
+        },
+        {
+          "name": "Restaurante Divisa dos Carneiros",
+          "type": "Seafood Restaurant",
+          "distance": "0.13 km"
+        },
+        {
+          "name": "JPZ Praia",
+          "type": "Pizza Restaurant",
+          "distance": "0.88 km"
+        },
+        {
+          "name": "Farmácia Biofarma Hotel Marinas",
+          "type": "Pharmacy",
+          "distance": "0.21 km"
+        },
+        {
+          "name": "Mercado Rota do Mar",
+          "type": "Market",
+          "distance": "0.82 km"
+        },
+        {
+          "name": "Restaurante Solar dos Camarões",
+          "type": "Restaurant",
+          "distance": "0.73 km"
+        },
+        {
+          "name": "NE Marinas - Carneiros",
+          "type": "Marina",
+          "distance": "0.85 km"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/photos/flats/10/01.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/10/02.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/10/03.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/10/04.webp",
+          "width": 1200,
+          "height": 2133
+        },
+        {
+          "src": "/photos/flats/10/05.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/10/06.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/10/07.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/10/08.webp",
+          "width": 1200,
+          "height": 2132
+        },
+        {
+          "src": "/photos/flats/10/09.webp",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "src": "/photos/flats/10/10.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/10/11.webp",
+          "width": 1200,
+          "height": 2132
+        },
+        {
+          "src": "/photos/flats/10/12.webp",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "src": "/photos/flats/10/13.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "/photos/flats/10/14.webp",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "src": "/photos/flats/10/15.webp",
+          "width": 1200,
+          "height": 2133
+        },
+        {
+          "src": "/photos/flats/10/16.webp",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "order": 12
+    }
+  ]
+}

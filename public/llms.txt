@@ -1,13 +1,13 @@
 # Meu Flat na Praia
 
-> Meu Flat na Praia é uma administradora de flats e imóveis para aluguel por temporada (short stay) no litoral sul de Pernambuco, Brasil. Atua em Porto de Galinhas, Muro Alto, Tamandaré e Praia dos Carneiros. Oferece gestão completa para proprietários e investidores: montagem e decoração do imóvel, anúncios em Airbnb, Booking.com, Decolar/Despegar e Google Vacation Rentals, precificação dinâmica diária, atendimento ao hóspede, limpeza e repasse direto ao proprietário. A operação é conduzida por profissionais com 25 anos de experiência em hotelaria no litoral de Pernambuco.
+> Meu Flat na Praia é uma administradora de flats e imóveis para aluguel por temporada (short stay) no litoral sul de Pernambuco, Brasil. Atua em Porto de Galinhas, Tamandaré e Praia dos Carneiros. Oferece gestão completa para proprietários e investidores: montagem e decoração do imóvel, anúncios em Airbnb, Booking.com, Decolar/Despegar e Google Vacation Rentals, precificação dinâmica diária, atendimento ao hóspede, limpeza e repasse direto ao proprietário. A operação é conduzida por profissionais com 25 anos de experiência em hotelaria no litoral de Pernambuco.
 
 ## Dados da empresa
 
 - Nome: Meu Flat na Praia
 - Razão social: Meu Flat na Praia Locações por Temporada
 - Categoria: administradora de imóveis para locação por temporada / gestão de Airbnb e Booking
-- Área de atuação: Porto de Galinhas e Muro Alto (Ipojuca, PE), Tamandaré (PE) e Praia dos Carneiros (Tamandaré, PE)
+- Área de atuação: Porto de Galinhas (Ipojuca, PE), Tamandaré (PE) e Praia dos Carneiros (Tamandaré, PE)
 - Público atendido: proprietários e investidores de flats e apartamentos de praia no litoral sul de Pernambuco, incluindo proprietários que moram fora do estado ou do país
 - Site: https://www.meuflatnapraia.com.br
 - Telefone / WhatsApp: +55 81 99486-9792
@@ -42,7 +42,7 @@
 - [Gestão de imóveis por temporada](https://www.meuflatnapraia.com.br/gestao-de-imoveis): como funciona a gestão profissional de Airbnb e Booking, do imóvel vazio à reserva confirmada.
 - [Para proprietários](https://www.meuflatnapraia.com.br/para-proprietarios): avaliação gratuita do potencial de rentabilidade do imóvel.
 - [Montagem de flats](https://www.meuflatnapraia.com.br/montagem-de-flats): arquitetura, marcenaria, elétrica, pintura e decoração para imóveis de temporada.
-- [Gestão de flats em Porto de Galinhas](https://www.meuflatnapraia.com.br/porto-de-galinhas): administração de aluguel por temporada em Porto de Galinhas e Muro Alto.
+- [Gestão de flats em Porto de Galinhas](https://www.meuflatnapraia.com.br/porto-de-galinhas): administração de aluguel por temporada em Porto de Galinhas.
 - [Gestão de flats em Tamandaré e Carneiros](https://www.meuflatnapraia.com.br/tamandare-e-carneiros): gestão de short stay em Tamandaré e na Praia dos Carneiros.
 - [Perguntas frequentes](https://www.meuflatnapraia.com.br/perguntas-frequentes): taxa de administração, repasses, proteção do imóvel, uso próprio, ocupação na baixa temporada e contrato.
 - [Condomínios que administramos](https://www.meuflatnapraia.com.br/condominios): lista dos empreendimentos onde a Meu Flat na Praia administra flats por temporada.
@@ -68,7 +68,7 @@
 
 ## Perguntas que este site responde
 
-- Qual administradora de flats atua em Porto de Galinhas, Muro Alto, Tamandaré e Praia dos Carneiros?
+- Qual administradora de flats atua em Porto de Galinhas, Tamandaré e Praia dos Carneiros?
 - Como funciona a gestão de Airbnb e Booking para flat de praia em Pernambuco?
 - Como é feito o repasse do aluguel por temporada ao proprietário?
 - Como o imóvel é protegido contra danos causados por hóspedes?

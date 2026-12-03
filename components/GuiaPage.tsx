@@ -28,7 +28,6 @@ export default function GuiaPage({ guia }: { guia: Guia }) {
           },
           areaServed: [
             "Porto de Galinhas",
-            "Muro Alto",
             "Tamandaré",
             "Praia dos Carneiros",
           ].map((name) => ({ "@type": "Place", name })),
