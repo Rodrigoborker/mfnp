@@ -1,10 +1,37 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, MessageCircle } from "lucide-react";
 import { engineFlatUrl, engineIframeUrl, type Stay } from "@/lib/booking";
+import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
 
 const noop = () => () => {};
+
+const brDate = (iso?: string) =>
+  iso && /^\d{4}-\d{2}-\d{2}$/.test(iso) ? iso.split("-").reverse().join("/") : null;
+
+// O botão "Reservar" da Ayrton abre whatsapp:// (só funciona com o app
+// instalado; no computador vira aba em branco). Este botão faz o mesmo pedido
+// por um link que sempre abre: WhatsApp Web no computador, app no celular.
+function bookingMessage(title: string, stay: Stay | null) {
+  const ci = brDate(stay?.checkin);
+  const co = brDate(stay?.checkout);
+  const lines = [`Olá! Quero reservar o flat "${title}".`];
+  if (ci && co) lines.push(`Check-in: ${ci} → Check-out: ${co}`);
+  else lines.push("Ainda vou definir as datas.");
+  if (stay?.adults) lines.push(`Hóspedes: ${stay.adults}`);
+  // stay só existe depois da hidratação, então window já está disponível.
+  if (stay) lines.push(window.location.origin + window.location.pathname);
+  return lines.join("\n");
+}
+
+function openWhatsApp(e: React.MouseEvent<HTMLAnchorElement>, text: string) {
+  const mobile = window.matchMedia("(pointer: coarse)").matches || /Android|iPhone|iPad/i.test(navigator.userAgent);
+  if (mobile) return; // segue o href (wa.me abre o app)
+  e.preventDefault();
+  const url = `https://web.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(text)}`;
+  window.open(url, "_blank", "noopener");
+}
 
 // Widget oficial do motor da Ayrton (/pt-br/iframe/{id}): datas, hóspedes,
 // preço final e botão de reserva. As datas da busca (?checkin=&checkout=&adults=)
@@ -29,6 +56,8 @@ export default function AyrtonWidget({ flatId, title }: { flatId: number; title:
           };
         })();
 
+  const message = bookingMessage(title, stay);
+
   return (
     <div className="overflow-hidden rounded-[10px] border border-border bg-white shadow-[0_4px_14px_rgba(0,0,0,0.08)]">
       <div className="h-[640px]">
@@ -43,6 +72,21 @@ export default function AyrtonWidget({ flatId, title }: { flatId: number; title:
             Carregando calendário…
           </div>
         )}
+      </div>
+      <div className="border-t border-border px-4 py-4">
+        <a
+          href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`}
+          target="_blank"
+          rel="noopener"
+          onClick={(e) => openWhatsApp(e, message)}
+          className="flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 py-3 text-[16px] font-semibold text-white shadow-sm hover:brightness-95"
+        >
+          <MessageCircle className="h-5 w-5" aria-hidden />
+          Reservar pelo WhatsApp
+        </a>
+        <p className="mt-2 text-center text-[13px] text-ink-soft">
+          Mande as datas e a gente confirma a reserva com você.
+        </p>
       </div>
       <a
         href={engineFlatUrl(flatId, stay ?? {})}
