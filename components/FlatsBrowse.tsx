@@ -4,6 +4,7 @@ import FlatCard from "@/components/FlatCard";
 import Reveal from "@/components/Reveal";
 import { DESTINOS_FLATS, FLATS, matchesDestino, stayQuery } from "@/lib/flats";
 import { quoteStay } from "@/lib/ayrton";
+import { whatsappUrl } from "@/lib/whatsapp";
 
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
 
@@ -24,10 +25,9 @@ export default async function FlatsBrowse({ sp }: { sp: FlatsSearch }) {
   const matching = FLATS.filter((f) => matchesDestino(f, destino)).filter(
     (f) => !adults || (f.capacity ?? 0) >= adults,
   );
-  // Livres primeiro (na ordem de sempre), indisponíveis no fim.
-  const flats = quotes
-    ? [...matching.filter((f) => quotes[f.id]), ...matching.filter((f) => !quotes[f.id])]
-    : matching;
+  // Com cotação, só aparecem os flats livres nas datas.
+  const flats = quotes ? matching.filter((f) => quotes[f.id]) : matching;
+  const noneFree = quotes !== null && matching.length > 0 && flats.length === 0;
 
   const tabHref = (slug?: string) => {
     const q = stayQuery(stay);
@@ -84,10 +84,24 @@ export default async function FlatsBrowse({ sp }: { sp: FlatsSearch }) {
                     flat={f}
                     query={query}
                     priority={i < 3}
-                    quote={quotes ? (quotes[f.id] ?? null) : undefined}
+                    quote={quotes?.[f.id]}
                   />
                 </Reveal>
               ))}
+            </div>
+          ) : noneFree ? (
+            <div className="rounded-[10px] bg-sand px-6 py-10 text-center text-[17px] text-ink">
+              <p className="mb-2 font-heading text-[26px] text-navy">Nenhum flat livre nessas datas</p>
+              <p className="text-ink-soft">
+                Tente mudar as datas ou o destino, ou{" "}
+                <a
+                  href={whatsappUrl("Olá! Procuro um flat, mas não achei datas livres no site. Podem me ajudar?")}
+                  className="text-orange underline"
+                >
+                  fale com a gente no WhatsApp
+                </a>
+                .
+              </p>
             </div>
           ) : (
             <p className="rounded-[10px] bg-sand px-6 py-10 text-center text-[17px] text-ink">
