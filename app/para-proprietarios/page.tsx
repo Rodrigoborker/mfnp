@@ -17,9 +17,9 @@ import RevealImage from "@/components/RevealImage";
 import LeadForm from "./LeadForm";
 
 export const metadata: Metadata = {
-  title: "Administração de flat para proprietários",
+  title: { absolute: "Alugue seu flat por temporada com gestão completa" },
   description:
-    "Transforme seu flat em renda por temporada sem abrir mão do controle. Avaliação gratuita, repasse direto ao proprietário e área exclusiva de acompanhamento.",
+    "Administramos seu flat em Porto de Galinhas, Tamandaré e Carneiros: anúncios, reservas, limpeza e repasse direto. Peça uma avaliação gratuita.",
   alternates: { canonical: "/para-proprietarios" },
 };
 

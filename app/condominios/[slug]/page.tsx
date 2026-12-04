@@ -36,8 +36,8 @@ export async function generateMetadata({
   if (!condo) return {};
   const destino = DESTINOS[condo.destino];
   return {
-    title: `Administração de flat no ${condo.nome}`,
-    description: `Administradora de flats e Airbnb no ${condo.nome}, ${destino.em}: precificação dinâmica, repasse direto ao proprietário e vistoria em toda estadia.`,
+    title: { absolute: `${condo.nome}: flats e gestão ${destino.em}` },
+    description: `${condo.nome}, ${destino.em}: localização, estrutura do prédio e administração de flats por temporada para proprietários.`,
     alternates: { canonical: `/condominios/${condo.slug}` },
   };
 }

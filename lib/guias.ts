@@ -38,7 +38,7 @@ export const GUIAS: Guia[] = [
     eyebrow: "Administradora de Airbnb",
     metaTitle: "Administradora de Airbnb em Porto de Galinhas",
     metaDescription:
-      "Administração de flats e Airbnb em Porto de Galinhas, Tamandaré e Carneiros: 20% sobre o valor líquido, sem fidelidade, com repasse direto ao proprietário.",
+      "Administradora de Airbnb em Porto de Galinhas: 20% sobre o valor líquido, sem fidelidade e com repasse direto. Veja o que está incluso.",
     h1: "Administradora de Airbnb em Porto de Galinhas",
     intro:
       "A Meu Flat na Praia administra flats e apartamentos de temporada em Porto de Galinhas, Tamandaré e Praia dos Carneiros. Cuidamos de tudo o que acontece entre o anúncio e o repasse: reservas, preço, atendimento, limpeza, vistoria e prestação de contas. Aqui estão as regras do jogo, com a taxa e o contrato abertos.",
@@ -154,9 +154,9 @@ export const GUIAS: Guia[] = [
     path: "/guias/flat-ou-pousada-em-porto-de-galinhas",
     kind: "article",
     eyebrow: "Guia para investidores",
-    metaTitle: "Flat ou pousada em Porto de Galinhas",
+    metaTitle: "Flat ou pousada em Porto de Galinhas: investir",
     metaDescription:
-      "Comparativo prático entre investir em flat ou em pousada em Porto de Galinhas: operação, risco, controle, uso próprio e o papel da administradora.",
+      "Vai investir em flat ou pousada em Porto de Galinhas? Compare operação, risco, controle, uso próprio e o papel da administradora antes de decidir.",
     h1: "Flat ou pousada em Porto de Galinhas: qual faz mais sentido para você?",
     intro:
       "Quem pensa em investir em hospedagem em Porto de Galinhas costuma comparar duas rotas: comprar um flat e entregar a operação a uma administradora, ou montar uma pousada e tocar o negócio. Não existe resposta universal, e este guia não promete que uma rota renda mais que a outra. Ele mostra o que muda em cada uma para você decidir pelo seu perfil.",
