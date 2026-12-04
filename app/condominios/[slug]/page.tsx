@@ -158,7 +158,7 @@ export default async function CondominioPage({
         <Breadcrumb
           current={condo.nome}
           href={path}
-          parent={{ name: "Condomínios", href: "/condominios" }}
+          parent={{ name: destino.nome, href: destino.href }}
         />
 
         <section className="px-6 pb-14 pt-10 text-center">

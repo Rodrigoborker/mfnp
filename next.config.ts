@@ -57,6 +57,8 @@ const nextConfig: NextConfig = {
       { source: "/en/:path*", destination: "/", permanent: true },
       { source: "/es", destination: "/", permanent: true },
       { source: "/es/:path*", destination: "/", permanent: true },
+      // A lista de condomínios foi retirada; as páginas de cada um continuam.
+      { source: "/condominios", destination: "/gestao-de-imoveis", permanent: true },
       // O portal só existe no host dele; no site principal, /portal vai para /flats.
       { source: "/portal", missing: portalHost, destination: "/flats", permanent: false },
       { source: "/portal/:path*", missing: portalHost, destination: "/flats", permanent: false },

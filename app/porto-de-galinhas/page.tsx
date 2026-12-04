@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import ImageSlot from "@/components/ImageSlot";
 import Reveal from "@/components/Reveal";
+import CondominiosLinks from "@/components/CondominiosLinks";
 import RevealImage from "@/components/RevealImage";
 
 export const metadata: Metadata = {
@@ -141,6 +142,11 @@ export default function PortoDeGalinhasPage() {
             </RevealImage>
           </div>
         </section>
+
+        <CondominiosLinks
+          destinos={["porto-de-galinhas"]}
+          titulo="Condomínios que administramos em Porto de Galinhas"
+        />
 
         {/* CTA */}
         <section className="border-t border-border bg-surface-alt">

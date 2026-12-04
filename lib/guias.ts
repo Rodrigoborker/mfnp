@@ -288,7 +288,7 @@ export const GUIAS: Guia[] = [
           "Destino: Porto de Galinhas tem fluxo turístico intenso; Tamandaré e Praia dos Carneiros atraem hóspedes que buscam tranquilidade e estadias mais longas.",
         ],
         after: [
-          "Veja como é cada destino nas páginas de Porto de Galinhas e de Tamandaré e Carneiros, e os empreendimentos na lista de condomínios que administramos.",
+          "Veja como é cada destino nas páginas de Porto de Galinhas e de Tamandaré e Carneiros, e os condomínios que administramos em cada um deles.",
         ],
       },
       {

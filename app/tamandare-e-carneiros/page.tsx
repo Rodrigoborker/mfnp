@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import ImageSlot from "@/components/ImageSlot";
 import Reveal from "@/components/Reveal";
+import CondominiosLinks from "@/components/CondominiosLinks";
 import RevealImage from "@/components/RevealImage";
 
 export const metadata: Metadata = {
@@ -149,6 +150,11 @@ export default function TamandareCarneirosPage() {
             </RevealImage>
           </div>
         </section>
+
+        <CondominiosLinks
+          destinos={["tamandare", "carneiros"]}
+          titulo="Condomínios que administramos em Tamandaré e Carneiros"
+        />
 
         {/* CTA */}
         <section className="border-t border-border bg-surface-alt">

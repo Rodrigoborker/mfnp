@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import FaqAccordion from "@/components/FaqAccordion";
 import Reveal from "@/components/Reveal";
+import CondominiosLinks from "@/components/CondominiosLinks";
 import { SITE_URL } from "@/lib/site";
 import { whatsappUrl } from "@/lib/whatsapp";
 import { GUIAS, getGuia, type Guia } from "@/lib/guias";
@@ -187,6 +188,13 @@ export default function GuiaPage({ guia }: { guia: Guia }) {
           </Reveal>
         </section>
 
+        {guia.slug === "administradora-de-airbnb-em-porto-de-galinhas" && (
+          <CondominiosLinks
+            destinos={["porto-de-galinhas"]}
+            titulo="Condomínios que administramos em Porto de Galinhas"
+          />
+        )}
+
         <section className="mx-auto max-w-brand px-6 pb-20">
           <h2 className="mb-5 text-center font-heading text-[28px] text-navy">
             Continue lendo
@@ -202,14 +210,6 @@ export default function GuiaPage({ guia }: { guia: Guia }) {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link
-                href="/condominios"
-                className="inline-block border border-border px-5 py-2.5 text-navy hover:border-orange hover:text-orange"
-              >
-                Condomínios que administramos
-              </Link>
-            </li>
             <li>
               <Link
                 href="/perguntas-frequentes"

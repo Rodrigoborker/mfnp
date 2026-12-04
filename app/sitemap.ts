@@ -14,7 +14,6 @@ const ROUTES: { path: string; lastModified: string }[] = [
   { path: "/porto-de-galinhas", lastModified: "2026-11-07" },
   { path: "/tamandare-e-carneiros", lastModified: "2026-11-07" },
   { path: "/perguntas-frequentes", lastModified: "2026-11-07" },
-  { path: "/condominios", lastModified: "2026-11-07" },
   { path: "/guias", lastModified: "2026-11-07" },
   { path: "/flats", lastModified: "2026-12-03" },
   ...FLATS.map((f) => ({ path: `/flats/${f.slug}`, lastModified: "2026-12-03" })),
