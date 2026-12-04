@@ -7,14 +7,15 @@ import BookingSearch from "@/components/BookingSearch";
 import FlatCard from "@/components/FlatCard";
 import ImageSlot from "@/components/ImageSlot";
 import Reveal from "@/components/Reveal";
+import { destinoPath } from "@/lib/destinos";
 import { DESTINOS_FLATS, FLATS } from "@/lib/flats";
 import { PORTAL_URL } from "@/lib/site";
 import { whatsappUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: { absolute: "Reserve seu flat em Porto de Galinhas, Tamandaré e Carneiros | Meu Flat na Praia" },
+  title: { absolute: "Flats em Porto de Galinhas, Tamandaré e Carneiros" },
   description:
-    "Flats equipados e decorados em Porto de Galinhas, Tamandaré e Praia dos Carneiros. Veja fotos, preço final e disponibilidade e reserve direto.",
+    "Alugue flat por temporada em Porto de Galinhas, Tamandaré e Carneiros. Veja fotos, disponibilidade e total da estadia e reserve direto.",
   alternates: { canonical: PORTAL_URL },
   openGraph: { url: PORTAL_URL, images: [`${PORTAL_URL}/photos/hero-por-do-sol.webp`] },
 };
@@ -101,7 +102,7 @@ export default function PortalHome() {
               return (
                 <Reveal key={d.slug} delay={i * 0.06}>
                   <Link
-                    href={`/flats?destino=${d.slug}`}
+                    href={destinoPath(d.slug)}
                     className="group relative block h-[260px] overflow-hidden rounded-[10px]"
                   >
                     <ImageSlot src={DEST_PHOTO[d.slug]} placeholder={d.nome} className="transition-transform duration-500 group-hover:scale-[1.03]" />

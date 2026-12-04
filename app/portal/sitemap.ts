@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { DESTINO_PAGES } from "@/lib/destinos";
 import { FLATS } from "@/lib/flats";
 import { PORTAL_URL } from "@/lib/site";
 
@@ -7,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: PORTAL_URL, lastModified: "2026-12-03" },
     { url: `${PORTAL_URL}/flats`, lastModified: "2026-12-03" },
+    ...DESTINO_PAGES.map((d) => ({ url: `${PORTAL_URL}/destinos/${d.slug}`, lastModified: "2026-12-03" })),
     ...FLATS.map((f) => ({ url: `${PORTAL_URL}/flats/${f.slug}`, lastModified: "2026-12-03" })),
   ];
 }

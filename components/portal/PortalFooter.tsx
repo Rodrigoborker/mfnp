@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { DESTINOS_FLATS } from "@/lib/booking";
+import { destinoPath } from "@/lib/destinos";
 import { SITE_URL } from "@/lib/site";
 import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
 
@@ -28,7 +29,7 @@ export default function PortalFooter() {
           <div className={col}>Destinos</div>
           <div className="flex flex-col gap-2.5 text-[15px]">
             {DESTINOS_FLATS.map((d) => (
-              <Link key={d.slug} href={`/flats?destino=${d.slug}`} className={link}>
+              <Link key={d.slug} href={destinoPath(d.slug)} className={link}>
                 {d.nome}
               </Link>
             ))}

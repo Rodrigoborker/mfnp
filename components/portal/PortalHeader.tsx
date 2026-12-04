@@ -7,9 +7,9 @@ import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
 const NAV_LINKS = [
   { href: "/", label: "Início" },
   { href: "/flats", label: "Todos os flats" },
-  { href: "/flats?destino=porto-de-galinhas", label: "Porto de Galinhas" },
-  { href: "/flats?destino=tamandare", label: "Tamandaré" },
-  { href: "/flats?destino=carneiros", label: "Carneiros" },
+  { href: "/destinos/porto-de-galinhas", label: "Porto de Galinhas" },
+  { href: "/destinos/tamandare", label: "Tamandaré" },
+  { href: "/destinos/praia-dos-carneiros", label: "Carneiros" },
 ];
 
 const WHATS = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
