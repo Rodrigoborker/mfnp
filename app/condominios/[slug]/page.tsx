@@ -23,6 +23,7 @@ import {
   DESTINOS,
   getCondominio,
 } from "@/lib/condominios";
+import { FLATS, condoOf } from "@/lib/flats";
 
 export function generateStaticParams() {
   return CONDOMINIOS.map((c) => ({ slug: c.slug }));
@@ -87,6 +88,9 @@ export default async function CondominioPage({
   const outros = CONDOMINIOS.filter(
     (c) => c.slug !== condo.slug && c.destino === condo.destino,
   );
+
+  const flats = FLATS.filter((f) => condoOf(f)?.slug === condo.slug);
+  const foto = flats[0]?.photos[0];
 
   const faqs = [
     {
@@ -193,7 +197,10 @@ export default async function CondominioPage({
 
         <section className="mx-auto grid max-w-brand grid-cols-1 items-center gap-12 px-6 pb-16 lg:grid-cols-2">
           <RevealImage className="relative h-[300px] overflow-hidden lg:h-[400px]">
-            <ImageSlot src={destino.foto} placeholder={destino.fotoAlt} />
+            <ImageSlot
+              src={foto?.src ?? destino.foto}
+              placeholder={foto ? `Flat no ${condo.nome}, ${destino.em}` : destino.fotoAlt}
+            />
           </RevealImage>
           <Reveal>
             <p className="mb-3 text-[20px] font-medium uppercase tracking-[0.14em] text-orange">
@@ -219,15 +226,25 @@ export default async function CondominioPage({
               O público que se hospeda aqui é formado principalmente por
               casais e famílias.
             </p>
-            <p className="mb-4 text-[22px] leading-relaxed text-ink-soft">
-              Como em todos os condomínios da nossa carteira, o prédio conta
-              com rooftop, piscina, garagem e elevadores.
-            </p>
             <p className="text-[22px] leading-relaxed text-ink-soft">
               Os anúncios são publicados em vários canais ao mesmo tempo e a
               tarifa é revisada continuamente contra a concorrência direta
               do destino.
             </p>
+            {flats.length > 0 && (
+              <div className="mt-6 text-[20px] text-ink-soft">
+                <p className="mb-2">Quer se hospedar? Flats que anunciamos neste condomínio:</p>
+                <ul className="space-y-2">
+                  {flats.map((f) => (
+                    <li key={f.id}>
+                      <a href={reserveHref(`/flats/${f.slug}`)} className="text-navy underline hover:text-orange">
+                        {f.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </Reveal>
         </section>
 

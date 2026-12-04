@@ -20,7 +20,7 @@ const ROUTES: { path: string; lastModified: string }[] = [
   ...GUIAS.map((g) => ({ path: g.path, lastModified: g.published })),
   ...CONDOMINIOS.map((c) => ({
     path: `/condominios/${c.slug}`,
-    lastModified: "2026-11-07",
+    lastModified: "2026-12-04",
   })),
 ];
 
