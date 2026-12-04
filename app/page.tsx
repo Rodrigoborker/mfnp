@@ -144,9 +144,9 @@ export default function HomePage() {
         <section className="mx-auto max-w-brand px-4 pt-4 sm:px-6 sm:pt-6">
           <div className="relative overflow-hidden rounded-[10px]">
             <div className="absolute inset-0">
-              <ImageSlot src="/photos/hero-por-do-sol.webp" placeholder="Pôr do sol na praia com espreguiçadeira e coqueiros" priority objectPosition="60% center" />
+              <ImageSlot src="/photos/hero-capela-carneiros.jpg" placeholder="Capela de São Benedito na Praia dos Carneiros ao pôr do sol" priority objectPosition="50% 60%" />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-r from-surface/70 via-surface/25 to-transparent" />
+            <div className="absolute inset-0 bg-surface/70 sm:bg-transparent sm:bg-gradient-to-r sm:from-surface/95 sm:via-surface/60 sm:via-45% sm:to-transparent sm:to-70%" />
 
             <div className="hero-enter relative flex min-h-[400px] flex-col justify-center px-6 py-16 text-ink sm:min-h-[460px] sm:px-14">
               <h1 className="mb-5 max-w-xl font-heading text-[44px] leading-[1.02] sm:text-[68px]">
