@@ -60,7 +60,7 @@ export const DESTINO_PAGES: DestinoPage[] = [
     faq: [
       {
         q: "Há flat para família ou grupo em Porto de Galinhas?",
-        a: "Sim. Há flats que acomodam até 6 pessoas. Use o filtro de hóspedes na busca para ver os que atendem ao seu grupo.",
+        a: "Sim. Há flats que acomodam até 4 pessoas. Para até 6, veja o apartamento de 2 quartos em Tamandaré. Use o filtro de hóspedes na busca para ver os que atendem ao seu grupo.",
       },
       ...FAQ_RESERVA,
     ],

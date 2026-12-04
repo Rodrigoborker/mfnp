@@ -8,6 +8,7 @@ import BookingSearch from "@/components/BookingSearch";
 import FlatCard from "@/components/FlatCard";
 import { DESTINO_PAGES, getDestinoPage } from "@/lib/destinos";
 import { FLATS, matchesDestino } from "@/lib/flats";
+import { SELECOES } from "@/lib/selecoes";
 import { PORTAL_URL } from "@/lib/site";
 import { whatsappUrl } from "@/lib/whatsapp";
 
@@ -102,6 +103,15 @@ export default async function DestinoPortalPage({ params }: PageProps<"/portal/d
           ))}
 
           <p className="mt-8">
+            Veja também:{" "}
+            {SELECOES.filter((s) => s.destinos.includes(d.slug)).map((s) => (
+              <Link key={s.slug} href={`/selecoes/${s.slug}`} className="mr-4 text-orange underline">
+                {s.nome}
+              </Link>
+            ))}
+          </p>
+
+          <p className="mt-4">
             Outros destinos:{" "}
             {DESTINO_PAGES.filter((o) => o.slug !== d.slug).map((o) => (
               <Link key={o.slug} href={`/destinos/${o.slug}`} className="mr-4 text-orange underline">

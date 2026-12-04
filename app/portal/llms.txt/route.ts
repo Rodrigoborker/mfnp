@@ -1,5 +1,6 @@
 import { DESTINO_PAGES } from "@/lib/destinos";
 import { FLATS, flatFacts } from "@/lib/flats";
+import { SELECOES } from "@/lib/selecoes";
 import { PORTAL_URL, SITE_URL } from "@/lib/site";
 import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
 
@@ -12,6 +13,8 @@ export function GET() {
     (f) => `- [${f.title}](${PORTAL_URL}/flats/${f.slug}): ${f.destination}; ${flatFacts(f).join(", ")}.`,
   ).join("\n");
 
+  const selecoes = SELECOES.map((s) => `- [${s.h1}](${PORTAL_URL}/selecoes/${s.slug}): ${s.resposta}`).join("\n");
+
   const body = `# Meu Flat na Praia: reservas
 
 > Aluguel por temporada de flats em Porto de Galinhas, Tamandaré e Praia dos Carneiros (Pernambuco, Brasil), com reserva direta pelo WhatsApp.
@@ -22,6 +25,9 @@ Check-in a partir das 14h, check-out até as 11h.
 
 ## Destinos
 ${destinos}
+
+## Seleções
+${selecoes}
 
 ## Flats
 ${flats}

@@ -35,8 +35,9 @@ const TEXT_OVERRIDES: Record<number, Partial<Pick<Flat, "summary" | "space" | "n
 };
 
 // Números errados no cadastro da Ayrton. Quando corrigirem lá, pode apagar.
-const FACT_OVERRIDES: Record<number, Partial<Pick<Flat, "bathrooms">>> = {
+const FACT_OVERRIDES: Record<number, Partial<Pick<Flat, "bathrooms" | "capacity">>> = {
   6: { bathrooms: 1 }, // Ora Beach: vem com 4 banheiros, o studio tem 1
+  11: { capacity: 4 }, // Nixxus II: cadastro diz 6, descrição e regras dizem no máximo 4
 };
 
 export const FLATS: Flat[] = data.flats.map((f) => ({
