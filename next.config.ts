@@ -21,7 +21,7 @@ const nextConfig: NextConfig = {
       beforeFiles: [
         { source: "/", has: portalHost, destination: "/portal" },
         {
-          source: "/:path((?!_next/|photos/|brand/|videos/|api/|portal(?:/|$)|icon\\.png|favicon\\.ico).+)",
+          source: "/:path((?!_next/|photos/|brand/|videos/|api/|portal(?:/|$)|icon\\.png|favicon\\.ico|google3a0aabe98bccff75\\.html).+)",
           has: portalHost,
           destination: "/portal/:path",
         },
