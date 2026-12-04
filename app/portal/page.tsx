@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description:
     "Alugue flat por temporada em Porto de Galinhas, Tamandaré e Carneiros. Veja fotos, disponibilidade e total da estadia e reserve direto.",
   alternates: { canonical: PORTAL_URL },
-  openGraph: { url: PORTAL_URL, images: [`${PORTAL_URL}/photos/hero-por-do-sol.webp`] },
+  openGraph: { url: PORTAL_URL, images: [`${PORTAL_URL}/photos/hero-porto-por-do-sol.jpg`] },
 };
 
 const DEST_PHOTO: Record<string, string> = {
@@ -68,21 +68,21 @@ export default function PortalHome() {
           <div className="relative overflow-hidden rounded-[10px]">
             <div className="absolute inset-0">
               <ImageSlot
-                src="/photos/hero-por-do-sol.webp"
-                placeholder="Pôr do sol na praia com espreguiçadeira e coqueiros"
+                src="/photos/hero-porto-por-do-sol.jpg"
+                placeholder="Pôr do sol com coqueiros à beira da água"
                 priority
-                objectPosition="60% center"
+                objectPosition="60% 40%"
               />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-r from-surface/75 via-surface/30 to-transparent" />
-            <div className="hero-enter relative flex min-h-[400px] flex-col justify-center px-6 py-16 text-ink sm:min-h-[460px] sm:px-14">
-              <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-orange">
+            <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-black/35 to-transparent" />
+            <div className="hero-enter relative flex min-h-[400px] flex-col justify-center px-6 py-16 text-white sm:min-h-[460px] sm:px-14">
+              <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-white">
                 Reserva direta
               </p>
               <h1 className="mb-5 max-w-xl font-heading text-[42px] leading-[1.02] sm:text-[64px]">
                 Seu flat no litoral de Pernambuco
               </h1>
-              <p className="max-w-md text-[17px] text-ink sm:text-[19px]">
+              <p className="max-w-md text-[17px] text-white sm:text-[19px]">
                 Flats equipados e decorados em Porto de Galinhas, Tamandaré e Carneiros.
               </p>
             </div>
