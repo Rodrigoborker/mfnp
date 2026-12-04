@@ -22,6 +22,7 @@ export function GET() {
 ## Como reservar
 Escolher flat e datas, conferir disponibilidade e total, e confirmar pelo WhatsApp +${WHATSAPP_NUMBER}.
 Check-in a partir das 14h, check-out até as 11h.
+Nenhum flat aceita animais de estimação.
 
 ## Destinos
 ${destinos}

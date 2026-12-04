@@ -25,7 +25,7 @@ const FAQ_RESERVA = [
   },
   {
     q: "Posso levar animal de estimação?",
-    a: "A regra muda de um flat para outro. Confirme pelo WhatsApp antes de reservar.",
+    a: "Não. Nenhum dos flats aceita animais de estimação.",
   },
 ];
 
