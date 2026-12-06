@@ -28,6 +28,8 @@ const CONDO_BY_FLAT: Record<number, string> = {
 
 // Números errados no cadastro da Ayrton. Quando corrigirem lá, pode apagar.
 const FACT_OVERRIDES: Record<number, Partial<Pick<Flat, "bathrooms" | "capacity">>> = {
+  5: { capacity: 3 }, // Ocean Blue: cadastro diz 4, o flat acomoda 3
+  9: { capacity: 3 }, // Beach Porto: cadastro diz 4, o flat acomoda 3
   6: { bathrooms: 1 }, // Ora Beach: vem com 4 banheiros, o studio tem 1
   11: { capacity: 4 }, // Nixxus II: cadastro diz 6, descrição e regras dizem no máximo 4
 };

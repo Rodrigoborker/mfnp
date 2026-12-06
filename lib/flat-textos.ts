@@ -37,7 +37,7 @@ export const FLAT_TEXTOS: Record<number, { title: string; summary: string; space
   5: {
     title: "Flat frente mar com varanda em Porto de Galinhas",
     summary:
-      "Flat de 1 quarto com varanda e vista frontal do mar no Ocean Blue, em Porto de Galinhas, a cerca de 20 m da praia.\n\nAcomoda até 4 hóspedes, com cama de casal no quarto privativo e sofá-cama de casal na sala. Tem cozinha, ar-condicionado e Wi-Fi. Fica na área dos grandes resorts.",
+      "Flat de 1 quarto com varanda e vista frontal do mar no Ocean Blue, em Porto de Galinhas, a cerca de 20 m da praia.\n\nAcomoda até 3 hóspedes, com cama de casal no quarto privativo e sofá-cama na sala. Tem cozinha, ar-condicionado e Wi-Fi. Fica na área dos grandes resorts.",
     space:
       "O Ocean Blue foi entregue em 2024 e tem rooftop com piscina e vista de 360º do mar, além de garagem. Check-in às 14h e check-out às 11h.",
   },
@@ -65,7 +65,7 @@ export const FLAT_TEXTOS: Record<number, { title: string; summary: string; space
   9: {
     title: "Flat de 1 quarto na Vila de Porto de Galinhas",
     summary:
-      "Flat de 30 m² com 1 quarto no Beach Porto, no centro de Porto de Galinhas, a cerca de 100 m da praia.\n\nTem cama de casal, sofá-cama, cozinha equipada, máquina de lavar, ar-condicionado e Wi-Fi.",
+      "Flat de 30 m² para até 3 hóspedes no Beach Porto, no centro de Porto de Galinhas, a cerca de 100 m da praia.\n\nTem 1 quarto com cama de casal, sofá-cama, cozinha equipada, máquina de lavar, ar-condicionado e Wi-Fi.",
     space:
       "O Beach Porto foi entregue em 2025 e tem garagem, piscina, área para churrasco, portaria virtual e cafeteria no prédio. Check-in às 14h e check-out às 11h.",
   },
