@@ -3,7 +3,7 @@
 // O slug continua o do motor. A primeira frase do summary vira a meta description:
 // manter com até 155 caracteres.
 
-export const FLAT_TEXTOS: Record<number, { title: string; summary: string; space: string }> = {
+export const FLAT_TEXTOS: Record<number, { title: string; summary: string; space: string; houseRules?: string }> = {
   1: {
     title: "Flat com varanda gourmet no centro de Porto de Galinhas",
     summary:
@@ -17,6 +17,8 @@ export const FLAT_TEXTOS: Record<number, { title: string; summary: string; space
       "Flat de 1 quarto no Porto Kai Residence, no centro de Porto de Galinhas, a cerca de 50 m do mar, para até 4 hóspedes.\n\nTem quarto privativo com cama de casal, sofá-cama de casal na sala, cozinha equipada, ar-condicionado, Wi-Fi e varanda.",
     space:
       "O Porto Kai Residence foi entregue em 2024 e tem piscina com vista para o mar, academia, estacionamento, elevador, recepção e área gourmet. Check-in às 14h e check-out às 11h.",
+    houseRules:
+      "Informações importantes sobre a estadia\nAPARTAMENTO PARA NÃO FUMANTES, SEM EXCEÇÃO\nEste apartamento é exclusivo para não fumantes. Caso seja detectado cheiro, vestígio ou haja denúncia de fumo, será cobrada imediatamente uma multa de R$ 500,00 para cobrir os custos de limpeza e desodorização.\nPreservar a qualidade do ambiente é um compromisso nosso com todos os hóspedes.\nEsta unidade não é um hotel. Por isso, não fornecemos itens de higiene pessoal, como sabonete, shampoo, condicionador, escova ou pasta de dente. Alimentos, bebidas e insumos para cozinhar (sal, óleo, açúcar, café etc.) também não estão incluídos.\nFornecemos roupa de cama e banho conforme a quantidade de hóspedes da reserva, sem reposição durante a estadia.\nRecomendamos que os hóspedes tragam os itens de uso pessoal e os mantimentos de que precisarem. O apartamento é equipado para uma estadia confortável e tranquila.\nPor segurança, apenas os hóspedes registrados podem acessar o prédio. Não são permitidas visitas.\nTodos os hóspedes devem enviar ao anfitrião, antes da chegada, uma foto do documento oficial de identificação (RG ou CNH). Sem isso, o acesso ao condomínio não será liberado.\nNão aceitamos reservas em nome de terceiros. A reserva deve estar no nome do hóspede titular que ficará no apartamento.",
   },
   3: {
     title: "Flat com piscina privativa no centro de Porto de Galinhas",
