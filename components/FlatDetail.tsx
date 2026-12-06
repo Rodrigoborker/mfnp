@@ -22,7 +22,7 @@ const firstSentence = (t: string, max = 155) => {
 // Metadados da página do flat. baseUrl = domínio canônico (site ou portal).
 export function flatMetadata(flat: Flat, baseUrl: string): Metadata {
   return {
-    title: `${flat.title} · ${flat.destination}`,
+    title: flat.title.includes(flat.destination) ? flat.title : `${flat.title} · ${flat.destination}`,
     description: firstSentence(flat.summary),
     alternates: { canonical: `${baseUrl}/flats/${flat.slug}` },
     openGraph: {

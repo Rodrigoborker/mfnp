@@ -1,5 +1,6 @@
 import data from "./flats.json";
 import { getCondominio } from "./condominios";
+import { FLAT_TEXTOS } from "./flat-textos";
 
 // Dados importados do motor da Ayrton por scripts/import-flats.mjs.
 // Para atualizar: node scripts/import-flats.mjs (regrava flats.json e public/flats).
@@ -25,15 +26,6 @@ const CONDO_BY_FLAT: Record<number, string> = {
   12: "bela-vista",
 };
 
-// Textos que vieram em outro idioma do motor (lá também estão assim no pt-BR).
-// Tradução fiel do original; quando corrigirem na Ayrton, pode apagar daqui.
-const TEXT_OVERRIDES: Record<number, Partial<Pick<Flat, "summary" | "space" | "neighborhood">>> = {
-  8: {
-    summary:
-      "Apartamento de 2 quartos no Terrazza Beach Residence, com piscina privativa de 6 m no terraço. Acomoda até 6 pessoas: suíte com cama de casal, quarto com 2 camas de solteiro e sofá-cama na sala. Cozinha completa, Wi-Fi, Smart TV de 50 polegadas e entrada por biometria. O prédio tem piscina na cobertura com vista panorâmica, academia, coworking e recepção e segurança 24 horas. A poucos passos da praia e a 200 m da Vila do Padre Arlindo, o centro gastronômico e de lazer de Tamandaré.",
-  },
-};
-
 // Números errados no cadastro da Ayrton. Quando corrigirem lá, pode apagar.
 const FACT_OVERRIDES: Record<number, Partial<Pick<Flat, "bathrooms" | "capacity">>> = {
   6: { bathrooms: 1 }, // Ora Beach: vem com 4 banheiros, o studio tem 1
@@ -42,7 +34,7 @@ const FACT_OVERRIDES: Record<number, Partial<Pick<Flat, "bathrooms" | "capacity"
 
 export const FLATS: Flat[] = data.flats.map((f) => ({
   ...f,
-  ...TEXT_OVERRIDES[f.id],
+  ...FLAT_TEXTOS[f.id],
   ...FACT_OVERRIDES[f.id],
 }));
 
