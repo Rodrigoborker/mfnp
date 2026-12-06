@@ -30,7 +30,7 @@ export const FLAT_TEXTOS: Record<number, { title: string; summary: string; space
   4: {
     title: "Flat com varanda na orla de Tamandaré, a 20 m do mar",
     summary:
-      "Studio com varanda no Maré Alta Beach Hall, no centro de Tamandaré (PE), a cerca de 20 m do mar, no calçadão da orla.\n\nTem cama de casal, cama de solteiro, sofá-cama, cozinha, ar-condicionado e Wi-Fi.",
+      "Studio com varanda para até 5 hóspedes no Maré Alta Beach Hall, no centro de Tamandaré (PE), a cerca de 20 m do mar.\n\nFica no calçadão da orla. Tem cama de casal, cama de solteiro, sofá-cama, cozinha, ar-condicionado e Wi-Fi.",
     space:
       "O condomínio foi entregue em 2024 e tem recepção 24h, restaurante, minimercado, salão de jogos e várias piscinas. O café da manhã é pago à parte. A churrasqueira precisa ser reservada na recepção. Check-in às 14h e check-out às 11h.",
   },
